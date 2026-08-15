@@ -1,1017 +1,2115 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Karalhokê do Allan 🏳️‍🌈🎤</title>
-  <link rel="icon" type="image/png" href="./favicon.png">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Karaocota 🏳️‍🌈🎤</title>
+    <link rel="icon" type="image/png" href="./favicon.png">
 </head>
-  <style>
-    :root{
-      --green:#009c3b;
-      --green-dark:#003f1f;
-      --yellow:#ffdf00;
-      --yellow-soft:#ffe96b;
-      --blue:#002776;
-      --white:#f8fbff;
-      --text:#f8fbff;
-      --muted:#c8d5ef;
-      --glass-border:rgba(255,255,255,0.18);
-      --shadow-soft:0 18px 50px rgba(0,0,0,0.28);
-      --shadow-card:0 14px 35px rgba(0,0,0,0.22);
-      --radius-lg:24px;
-      --transition:180ms ease;
+<style>
+    :root {
+        --green: #004AAD;
+        --green-dark: #002d72;
+        --yellow: #E4BA55;
+        --yellow-soft: #F5D98A;
+        --blue: #004AAD;
+        --red: #EC6953;
+        --white: #FEFEFE;
+        --text: #FEFEFE;
+        --muted: #f3ead7;
+        --glass-border: rgba(254, 254, 254, 0.18);
+        --shadow-soft: 0 18px 50px rgba(0, 0, 0, 0.28);
+        --shadow-card: 0 14px 35px rgba(0, 0, 0, 0.22);
+        --radius-lg: 24px;
+        --transition: 180ms ease;
     }
 
-    *{ box-sizing:border-box; }
-
-    body{
-      margin:0;
-      min-height:100vh;
-      font-family:"Segoe UI", Roboto, Arial, sans-serif;
-      color:var(--text);
-      background:
-        radial-gradient(circle at 20% 10%, rgba(255,223,0,0.35), transparent 22%),
-        radial-gradient(circle at 80% 0%, rgba(27,77,255,0.35), transparent 25%),
-        radial-gradient(circle at 50% 100%, rgba(0,156,59,0.45), transparent 28%),
-        linear-gradient(135deg, #031b14 0%, #061d46 48%, #020713 100%);
-      display:flex;
-      justify-content:center;
-      padding:28px;
-      overflow-x:hidden;
+    * {
+        box-sizing: border-box;
     }
 
-    body::before{
-      content:"";
-      position:fixed;
-      inset:0;
-      pointer-events:none;
-      opacity:0.24;
-      background:
-        linear-gradient(90deg, transparent 49%, rgba(255,255,255,0.08) 50%, transparent 51%),
-        linear-gradient(0deg, transparent 49%, rgba(255,255,255,0.05) 50%, transparent 51%);
-      background-size:90px 90px;
-      mask-image:radial-gradient(circle at center, black, transparent 78%);
+    body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: "Segoe UI", Roboto, Arial, sans-serif;
+        color: var(--text);
+        background:
+            radial-gradient(circle at 20% 10%, rgba(228, 186, 85, 0.30), transparent 22%),
+            radial-gradient(circle at 80% 0%, rgba(236, 105, 83, 0.28), transparent 25%),
+            radial-gradient(circle at 50% 100%, rgba(0, 74, 173, 0.42), transparent 30%),
+            linear-gradient(135deg, #3b1d0d 0%, #004AAD 42%, #2d120c 100%);
+        display: flex;
+        justify-content: center;
+        padding: 28px;
+        overflow-x: hidden;
     }
 
-    .app{
-      width:100%;
-      max-width:1180px;
-      display:grid;
-      grid-template-columns:minmax(0, 1fr) 390px;
-      gap:22px;
-      position:relative;
-      z-index:1;
+    body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        opacity: 0.24;
+        background:
+            linear-gradient(90deg, transparent 49%, rgba(255, 255, 255, 0.08) 50%, transparent 51%),
+            linear-gradient(0deg, transparent 49%, rgba(255, 255, 255, 0.05) 50%, transparent 51%);
+        background-size: 90px 90px;
+        mask-image: radial-gradient(circle at center, black, transparent 78%);
     }
 
-    header{
-      grid-column:1/-1;
-      display:grid;
-      grid-template-columns:minmax(0, 1fr) minmax(320px, 440px);
-      gap:18px;
-      align-items:center;
-      padding:22px;
-      border:1px solid var(--glass-border);
-      border-radius:var(--radius-lg);
-      background:
-        linear-gradient(135deg, rgba(255,255,255,0.14), rgba(255,255,255,0.055)),
-        linear-gradient(90deg, rgba(0,156,59,0.25), rgba(255,223,0,0.12), rgba(0,39,118,0.28));
-      box-shadow:var(--shadow-soft);
-      backdrop-filter:blur(18px);
-      overflow:hidden;
-      position:relative;
+    .app {
+        width: 100%;
+        max-width: 1180px;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 390px;
+        gap: 22px;
+        position: relative;
+        z-index: 1;
     }
 
-    .badge{
-      display:inline-flex;
-      align-items:center;
-      gap:8px;
-      padding:7px 11px;
-      margin-bottom:10px;
-      border-radius:999px;
-      background:rgba(0,0,0,0.28);
-      border:1px solid rgba(255,255,255,0.18);
-      color:var(--yellow-soft);
-      font-size:0.78rem;
-      font-weight:800;
-      letter-spacing:0.08em;
-      text-transform:uppercase;
+    header {
+        grid-column: 1/-1;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto minmax(300px, 420px);
+        gap: 18px;
+        align-items: center;
+        padding: 22px;
+        border: 1px solid var(--glass-border);
+        border-radius: var(--radius-lg);
+        background:
+            linear-gradient(135deg, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.055)),
+            linear-gradient(90deg, rgba(0, 156, 59, 0.25), rgba(255, 223, 0, 0.12), rgba(0, 39, 118, 0.28));
+        box-shadow: var(--shadow-soft);
+        backdrop-filter: blur(18px);
+        overflow: hidden;
+        position: relative;
     }
 
-    .live-dot{
-      width:8px;
-      height:8px;
-      border-radius:50%;
-      background:var(--yellow);
-      animation:pulse 1.4s infinite;
+    .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 7px 11px;
+        margin-bottom: 10px;
+        border-radius: 999px;
+        background: rgba(0, 0, 0, 0.28);
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        color: var(--yellow-soft);
+        font-size: 0.78rem;
+        font-weight: 800;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
     }
 
-    @keyframes pulse{
-      0%{box-shadow:0 0 0 0 rgba(255,223,0,0.7);}
-      70%{box-shadow:0 0 0 10px rgba(255,223,0,0);}
-      100%{box-shadow:0 0 0 0 rgba(255,223,0,0);}
+    .live-dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: var(--yellow);
+        animation: pulse 1.4s infinite;
     }
 
-    h1{
-      margin:0;
-      font-size:clamp(1.7rem, 4vw, 3.15rem);
-      line-height:1;
-      letter-spacing:-0.05em;
+    @keyframes pulse {
+        0% {
+            box-shadow: 0 0 0 0 rgba(255, 223, 0, 0.7);
+        }
+
+        70% {
+            box-shadow: 0 0 0 10px rgba(255, 223, 0, 0);
+        }
+
+        100% {
+            box-shadow: 0 0 0 0 rgba(255, 223, 0, 0);
+        }
     }
 
-    .subtitle{
-      margin:10px 0 0;
-      color:var(--muted);
-      font-size:1rem;
-      line-height:1.45;
-      max-width:680px;
+    h1 {
+        margin: 0;
+        font-size: clamp(1.7rem, 4vw, 3.15rem);
+        line-height: 1;
+        letter-spacing: -0.05em;
     }
 
-    .search-panel{
-      display:grid;
-      grid-template-columns:1fr auto;
-      gap:10px;
-      padding:10px;
-      border-radius:18px;
-      background:rgba(0,0,0,0.25);
-      border:1px solid rgba(255,255,255,0.15);
+    .subtitle {
+        margin: 10px 0 0;
+        color: var(--muted);
+        font-size: 1rem;
+        line-height: 1.45;
+        max-width: 680px;
     }
 
-    input, button{
-      font:inherit;
-      border:none;
-      outline:none;
+    .qr-header-card {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+        padding: 8px 12px 8px 8px;
+        border-radius: 14px;
+        background: rgba(255, 255, 255, 0.94);
+        border: 1px solid rgba(255, 255, 255, 0.6);
+        text-decoration: none;
+        box-shadow: 0 10px 22px rgba(0, 0, 0, 0.28);
+        transition: var(--transition);
+        white-space: nowrap;
     }
 
-    input{
-      width:100%;
-      padding:14px 15px;
-      border-radius:14px;
-      background:rgba(255,255,255,0.10);
-      color:var(--text);
-      border:1px solid rgba(255,255,255,0.12);
+    .qr-header-card:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 14px 26px rgba(0, 0, 0, 0.32);
     }
 
-    input::placeholder{ color:rgba(248,251,255,0.58); }
-
-    button{
-      padding:13px 17px;
-      border-radius:14px;
-      background:linear-gradient(135deg, var(--yellow), #fff176);
-      color:#18200a;
-      font-weight:900;
-      cursor:pointer;
-      box-shadow:0 12px 25px rgba(255,223,0,0.18);
+    .qr-code-img-header {
+        width: 56px;
+        height: 56px;
+        border-radius: 6px;
+        display: block;
+        background: #fff;
+        flex-shrink: 0;
     }
 
-    .left, .right{
-      border-radius:var(--radius-lg);
-      background:linear-gradient(180deg, rgba(255,255,255,0.12), rgba(255,255,255,0.045));
-      border:1px solid var(--glass-border);
-      box-shadow:var(--shadow-card);
-      backdrop-filter:blur(16px);
+    .qr-header-card span {
+        font-size: 0.68rem;
+        font-weight: 800;
+        line-height: 1.25;
+        color: #101820;
+        white-space: normal;
     }
 
-    .left{
-      padding:16px;
-      min-width:0;
+    #sugerirBtn {
+        background: linear-gradient(135deg, rgba(255, 255, 255, 0.20), rgba(255, 255, 255, 0.08));
+        color: var(--white);
+        border: 1px solid rgba(255, 255, 255, 0.25);
+        box-shadow: none;
     }
 
-    .right{
-      padding:16px;
-      align-self:start;
-      position:sticky;
-      top:24px;
+    .search-panel {
+        display: grid;
+        grid-template-columns: 1fr auto auto;
+        gap: 10px;
+        padding: 10px;
+        border-radius: 18px;
+        background: rgba(0, 0, 0, 0.25);
+        border: 1px solid rgba(255, 255, 255, 0.15);
     }
 
-    .section-title{
-      display:flex;
-      justify-content:space-between;
-      gap:12px;
-      margin:0 0 12px;
-      font-size:0.82rem;
-      color:var(--muted);
-      text-transform:uppercase;
-      letter-spacing:0.10em;
-      font-weight:800;
+    input,
+    button {
+        font: inherit;
+        border: none;
+        outline: none;
     }
 
-    .section-title span:last-child{
-      color:var(--yellow-soft);
-      font-size:0.78rem;
+    input {
+        width: 100%;
+        padding: 14px 15px;
+        border-radius: 14px;
+        background: rgba(255, 255, 255, 0.10);
+        color: var(--text);
+        border: 1px solid rgba(255, 255, 255, 0.12);
     }
 
-    .player-shell{
-      padding:10px;
-      border-radius:22px;
-      background:linear-gradient(135deg, rgba(0,156,59,0.65), rgba(255,223,0,0.45), rgba(0,39,118,0.65));
-      box-shadow:0 18px 42px rgba(0,0,0,0.35);
-      overflow:hidden;
+    input::placeholder {
+        color: rgba(248, 251, 255, 0.58);
     }
 
-    .player-wrap{
-      background:#000;
-      border-radius:16px;
-      overflow:hidden;
-      position:relative;
-      padding-top:56.25%;
+    button {
+        padding: 13px 17px;
+        border-radius: 14px;
+        background: linear-gradient(135deg, var(--yellow), #fff176);
+        color: #18200a;
+        font-weight: 900;
+        cursor: pointer;
+        box-shadow: 0 12px 25px rgba(255, 223, 0, 0.18);
     }
 
-    #player{
-      position:absolute;
-      inset:0;
-      width:100%;
-      height:100%;
+    .left,
+    .right {
+        border-radius: var(--radius-lg);
+        background: linear-gradient(180deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.045));
+        border: 1px solid var(--glass-border);
+        box-shadow: var(--shadow-card);
+        backdrop-filter: blur(16px);
     }
 
-    .status-row{
-      display:flex;
-      justify-content:space-between;
-      gap:10px;
-      margin:14px 2px 0;
-      color:var(--muted);
-      font-size:0.92rem;
+    .left {
+        padding: 16px;
+        min-width: 0;
     }
 
-    .now-playing{
-      overflow:hidden;
-      text-overflow:ellipsis;
-      white-space:nowrap;
+    .right {
+        padding: 16px;
+        align-self: start;
+        position: sticky;
+        top: 24px;
     }
 
-    .arena-chip{
-      color:#07210e;
-      background:linear-gradient(135deg, #d9ff6c, var(--yellow));
-      padding:7px 10px;
-      border-radius:999px;
-      font-weight:900;
-      font-size:0.78rem;
+    .section-title {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        margin: 0 0 12px;
+        font-size: 0.82rem;
+        color: var(--muted);
+        text-transform: uppercase;
+        letter-spacing: 0.10em;
+        font-weight: 800;
     }
 
-    .feedback{
-      min-height:24px;
-      margin:14px 2px 0;
-      color:var(--muted);
-      font-size:0.92rem;
+    .section-title span:last-child {
+        color: var(--yellow-soft);
+        font-size: 0.78rem;
     }
 
-    .feedback.error{ color:#ffd1ce; }
-
-    .results{
-      margin-top:14px;
-      display:grid;
-      grid-template-columns:repeat(auto-fill,minmax(180px,1fr));
-      gap:12px;
+    .player-shell {
+        padding: 10px;
+        border-radius: 22px;
+        background: linear-gradient(135deg, rgba(0, 156, 59, 0.65), rgba(255, 223, 0, 0.45), rgba(0, 39, 118, 0.65));
+        box-shadow: 0 18px 42px rgba(0, 0, 0, 0.35);
+        overflow: hidden;
     }
 
-    .result{
-      background:linear-gradient(180deg, rgba(255,255,255,0.13), rgba(255,255,255,0.055));
-      border:1px solid rgba(255,255,255,0.14);
-      padding:9px;
-      border-radius:16px;
-      cursor:pointer;
-      overflow:hidden;
+    .player-wrap {
+        background: #000;
+        border-radius: 16px;
+        overflow: hidden;
+        position: relative;
+        padding-top: 56.25%;
     }
 
-    .result img{
-      width:100%;
-      aspect-ratio:16/9;
-      object-fit:cover;
-      border-radius:12px;
-      display:block;
+    #player {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
     }
 
-    .result h4{
-      margin:10px 2px 2px;
-      font-size:0.92rem;
-      line-height:1.25;
-      color:var(--white);
+    .status-row {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        margin: 14px 2px 0;
+        color: var(--muted);
+        font-size: 0.92rem;
     }
 
-    .score-box{
-      position:relative;
-      background:linear-gradient(180deg, rgba(0,0,0,0.36), rgba(0,0,0,0.22));
-      border:1px solid rgba(255,255,255,0.14);
-      padding:16px;
-      border-radius:20px;
-      margin-bottom:14px;
-      overflow:hidden;
+    .now-playing {
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
     }
 
-    .score-label{
-      display:flex;
-      justify-content:space-between;
-      gap:10px;
-      font-size:0.84rem;
-      color:var(--muted);
-      text-transform:uppercase;
-      letter-spacing:0.1em;
-      font-weight:900;
-      position:relative;
-      z-index:1;
+    .arena-chip {
+        color: #07210e;
+        background: linear-gradient(135deg, #d9ff6c, var(--yellow));
+        padding: 7px 10px;
+        border-radius: 999px;
+        font-weight: 900;
+        font-size: 0.78rem;
     }
 
-    .score-label em{
-      color:var(--yellow-soft);
-      font-style:normal;
-      font-size:0.74rem;
+    .feedback {
+        min-height: 24px;
+        margin: 14px 2px 0;
+        color: var(--muted);
+        font-size: 0.92rem;
     }
 
-    .scoreboard{
-      margin-top:12px;
-      padding:15px 12px;
-      border-radius:18px;
-      background:
-        linear-gradient(135deg, rgba(0,39,118,0.75), rgba(0,0,0,0.45)),
-        repeating-linear-gradient(90deg, rgba(255,255,255,0.055) 0 1px, transparent 1px 9px);
-      border:1px solid rgba(255,255,255,0.14);
+    .feedback.error {
+        color: #ffd1ce;
     }
 
-    .big-score{
-      font-size:clamp(3.2rem, 8vw, 5rem);
-      line-height:0.95;
-      font-weight:1000;
-      color:var(--yellow);
-      text-align:center;
-      letter-spacing:-0.06em;
-      text-shadow:0 0 24px rgba(255,223,0,0.30);
+    .results {
+        margin-top: 14px;
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+        gap: 12px;
     }
 
-    .points{
-      margin-top:3px;
-      text-align:center;
-      color:var(--muted);
-      font-weight:800;
-      letter-spacing:0.16em;
-      text-transform:uppercase;
-      font-size:0.72rem;
+    .result {
+        background: linear-gradient(180deg, rgba(255, 255, 255, 0.13), rgba(255, 255, 255, 0.055));
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        padding: 9px;
+        border-radius: 16px;
+        cursor: pointer;
+        overflow: hidden;
     }
 
-    .small{
-      min-height:22px;
-      margin-top:12px;
-      text-align:center;
-      color:var(--white);
-      line-height:1.4;
-      font-weight:700;
+    .result img {
+        width: 100%;
+        aspect-ratio: 16/9;
+        object-fit: cover;
+        border-radius: 12px;
+        display: block;
     }
 
-    .history-list{
-      display:flex;
-      flex-direction:column;
-      gap:10px;
+    .result h4 {
+        margin: 10px 2px 2px;
+        font-size: 0.92rem;
+        line-height: 1.25;
+        color: var(--white);
     }
 
-    .history-empty{
-      color:var(--muted);
-      line-height:1.45;
-      font-size:0.94rem;
-      padding:6px 0 2px;
+    .score-box {
+        position: relative;
+        background: linear-gradient(180deg, rgba(0, 0, 0, 0.36), rgba(0, 0, 0, 0.22));
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        padding: 16px;
+        border-radius: 20px;
+        margin-bottom: 14px;
+        overflow: hidden;
     }
 
-    .history-item{
-      display:grid;
-      grid-template-columns:1fr auto;
-      gap:8px;
-      align-items:center;
-      padding:11px;
-      border-radius:14px;
-      background:rgba(255,255,255,0.08);
-      border:1px solid rgba(255,255,255,0.10);
+    .score-label {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        font-size: 0.84rem;
+        color: var(--muted);
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        font-weight: 900;
+        position: relative;
+        z-index: 1;
     }
 
-    .history-title{
-      font-weight:800;
-      font-size:0.9rem;
-      overflow:hidden;
-      text-overflow:ellipsis;
-      white-space:nowrap;
+    .score-label em {
+        color: var(--yellow-soft);
+        font-style: normal;
+        font-size: 0.74rem;
     }
 
-    .history-msg{
-      grid-column:1/-1;
-      color:var(--muted);
-      font-size:0.8rem;
-      line-height:1.35;
+    .scoreboard {
+        margin-top: 12px;
+        padding: 15px 12px;
+        border-radius: 18px;
+        background:
+            linear-gradient(135deg, rgba(0, 39, 118, 0.75), rgba(0, 0, 0, 0.45)),
+            repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.055) 0 1px, transparent 1px 9px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
     }
 
-    .history-score{
-      padding:7px 9px;
-      border-radius:999px;
-      background:linear-gradient(135deg, var(--yellow), #fff6a8);
-      color:#1e270a;
-      font-weight:1000;
-      font-size:0.84rem;
+    .big-score {
+        font-size: clamp(3.2rem, 8vw, 5rem);
+        line-height: 0.95;
+        font-weight: 1000;
+        color: var(--yellow);
+        text-align: center;
+        letter-spacing: -0.06em;
+        text-shadow: 0 0 24px rgba(255, 223, 0, 0.30);
     }
 
-    .photo-frame{
-      position:relative;
-      height:220px;
-      border-radius:18px;
-      overflow:hidden;
-      margin-top:12px;
-      background:
-        linear-gradient(135deg, rgba(0,39,118,0.75), rgba(0,0,0,0.45)),
-        repeating-linear-gradient(90deg, rgba(255,255,255,0.055) 0 1px, transparent 1px 9px);
-      border:1px solid rgba(255,255,255,0.14);
-      box-shadow:inset 0 1px 0 rgba(255,255,255,0.1);
+    .points {
+        margin-top: 3px;
+        text-align: center;
+        color: var(--muted);
+        font-weight: 800;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        font-size: 0.72rem;
     }
 
-    .photo-frame::after{
-      content:"";
-      position:absolute;
-      inset:0;
-      pointer-events:none;
-      background:
-        radial-gradient(circle at 20% 0%, rgba(255,223,0,0.20), transparent 35%),
-        linear-gradient(180deg, transparent 60%, rgba(0,0,0,0.45));
-      z-index:5;
+    .small {
+        min-height: 22px;
+        margin-top: 12px;
+        text-align: center;
+        color: var(--white);
+        line-height: 1.4;
+        font-weight: 700;
     }
 
-    .birthday-hat{
-      position:absolute;
-      top:8px;
-      right:10px;
-      z-index:10;
-      font-size:2.2rem;
-      transform:rotate(12deg);
-      filter:drop-shadow(0 6px 10px rgba(0,0,0,0.45));
+    .history-list {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
     }
 
-    .photo-slider{
-      width:100%;
-      height:100%;
-      position:relative;
-      overflow:hidden;
+    .history-empty {
+        color: var(--muted);
+        line-height: 1.45;
+        font-size: 0.94rem;
+        padding: 6px 0 2px;
     }
 
-    .photo-slider img{
-      position:absolute;
-      inset:0;
-      width:100%;
-      height:100%;
-      object-fit:cover;
-      opacity:0;
-      transform:translateX(-100%);
-      transition:opacity 900ms ease, transform 900ms ease;
+    .history-item {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 8px;
+        align-items: center;
+        padding: 11px;
+        border-radius: 14px;
+        background: rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(255, 255, 255, 0.10);
     }
 
-    .photo-slider img.active{
-      opacity:1;
-      transform:translateX(0);
+    .history-title {
+        font-weight: 800;
+        font-size: 0.9rem;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
     }
 
-    .photo-slider img.exit{
-      opacity:0;
-      transform:translateX(100%);
+    .history-msg {
+        grid-column: 1/-1;
+        color: var(--muted);
+        font-size: 0.8rem;
+        line-height: 1.35;
     }
 
-    .photo-caption{
-      position:absolute;
-      left:12px;
-      right:12px;
-      bottom:10px;
-      z-index:10;
-      color:var(--yellow-soft);
-      font-size:0.78rem;
-      font-weight:900;
-      text-transform:uppercase;
-      letter-spacing:0.08em;
-      text-shadow:0 3px 8px rgba(0,0,0,0.7);
+    .history-score {
+        padding: 7px 9px;
+        border-radius: 999px;
+        background: linear-gradient(135deg, var(--yellow), #fff6a8);
+        color: #1e270a;
+        font-weight: 1000;
+        font-size: 0.84rem;
     }
 
-    footer{
-      grid-column:1/-1;
-      text-align:center;
-      color:var(--muted);
-      font-size:0.9rem;
-      padding:6px 0 2px;
+    .fila-form {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        margin-top: 2px;
     }
 
-    .loading-dots::after{
-      content:"";
-      animation:dots 1.2s steps(4, end) infinite;
+    .fila-form input {
+        padding: 11px 12px;
+        font-size: 0.88rem;
+        border-radius: 12px;
     }
 
-    @keyframes dots{
-      0%{content:"";}
-      25%{content:".";}
-      50%{content:"..";}
-      75%{content:"...";}
-      100%{content:"";}
+    .fila-form button {
+        padding: 11px 12px;
+        border-radius: 12px;
+        font-size: 0.86rem;
+        background: linear-gradient(135deg, var(--yellow), #fff176);
     }
 
-    @media (max-width:980px){
-      body{ padding:18px; }
-
-      .app{ grid-template-columns:1fr; }
-
-      header{ grid-template-columns:1fr; }
-
-      .right{ position:static; }
+    .fila-list {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        margin-top: 12px;
     }
 
-    @media (max-width:620px){
-      body{ padding:12px; }
-
-      header, .left, .right{ border-radius:20px; }
-
-      header{ padding:18px; }
-
-      .search-panel{ grid-template-columns:1fr; }
-
-      button{ width:100%; }
-
-      .results{ grid-template-columns:1fr; }
-
-      .status-row{
-        align-items:flex-start;
-        flex-direction:column;
-      }
-
-      .score-label{
-        align-items:flex-start;
-        flex-direction:column;
-      }
+    .fila-empty {
+        color: var(--muted);
+        font-size: 0.88rem;
+        line-height: 1.4;
+        padding: 2px 0;
     }
-  </style>
+
+    .fila-item {
+        display: grid;
+        grid-template-columns: auto 1fr auto;
+        align-items: center;
+        gap: 9px;
+        padding: 9px 10px;
+        border-radius: 12px;
+        background: rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(255, 255, 255, 0.10);
+    }
+
+    .fila-pos {
+        width: 24px;
+        height: 24px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, var(--green), var(--green-dark));
+        color: var(--white);
+        font-weight: 900;
+        font-size: 0.78rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+    }
+
+    .fila-info {
+        min-width: 0;
+    }
+
+    .fila-info .nome {
+        font-weight: 800;
+        font-size: 0.86rem;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .fila-info .musica {
+        color: var(--muted);
+        font-size: 0.78rem;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .fila-remove {
+        background: none;
+        color: var(--muted);
+        font-size: 0.9rem;
+        padding: 4px 8px;
+        cursor: pointer;
+    }
+
+    .fila-remove:hover {
+        color: #ffd1ce;
+    }
+
+    .fila-chamar-btn {
+        width: 100%;
+        margin-top: 12px;
+        background: linear-gradient(135deg, var(--green), #06c85a);
+        color: var(--white);
+    }
+
+    .fila-banner {
+        min-height: 20px;
+        margin-top: 10px;
+        color: var(--yellow-soft);
+        font-size: 0.84rem;
+        font-weight: 800;
+        text-align: center;
+        line-height: 1.35;
+    }
+
+    .fila-qr-card {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-top: 10px;
+        padding: 9px 12px 9px 9px;
+        border-radius: 14px;
+        background: rgba(255, 255, 255, 0.94);
+        border: 1px solid rgba(255, 255, 255, 0.6);
+        text-decoration: none;
+        box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+        transition: var(--transition);
+    }
+
+    .fila-qr-card:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 12px 22px rgba(0, 0, 0, 0.3);
+    }
+
+    .fila-qr-img {
+        width: 52px;
+        height: 52px;
+        border-radius: 6px;
+        display: block;
+        background: #fff;
+        flex-shrink: 0;
+    }
+
+    .fila-qr-card span {
+        font-size: 0.72rem;
+        font-weight: 800;
+        line-height: 1.3;
+        color: #101820;
+    }
+
+    .history-clear-btn {
+        width: 100%;
+        margin-bottom: 12px;
+        padding: 9px 12px;
+        border-radius: 12px;
+        background: rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        color: var(--muted);
+        font-size: 0.8rem;
+        font-weight: 800;
+        box-shadow: none;
+    }
+
+    .history-clear-btn:hover {
+        color: #ffd1ce;
+        border-color: rgba(255, 209, 206, 0.4);
+    }
+
+    .mobile-fila-overlay {
+        display: none;
+        position: fixed;
+        inset: 0;
+        z-index: 1000;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+        background:
+            radial-gradient(circle at 20% 10%, rgba(255, 223, 0, 0.35), transparent 22%),
+            radial-gradient(circle at 80% 0%, rgba(27, 77, 255, 0.35), transparent 25%),
+            radial-gradient(circle at 50% 100%, rgba(0, 156, 59, 0.45), transparent 28%),
+            linear-gradient(135deg, #031b14 0%, #061d46 48%, #020713 100%);
+    }
+
+    body.modo-mobile .app {
+        display: none;
+    }
+
+    body.modo-mobile .mobile-fila-overlay {
+        display: flex;
+    }
+
+    .mobile-fila-card {
+        width: 100%;
+        max-width: 380px;
+        padding: 28px 24px;
+        border-radius: 24px;
+        text-align: center;
+        background: linear-gradient(180deg, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.05));
+        border: 1px solid var(--glass-border);
+        box-shadow: var(--shadow-soft);
+        backdrop-filter: blur(18px);
+    }
+
+    .mobile-fila-emoji {
+        font-size: 2.6rem;
+        margin-bottom: 6px;
+    }
+
+    .mobile-fila-card h2 {
+        margin: 0 0 6px;
+        font-size: 1.7rem;
+        letter-spacing: -0.03em;
+    }
+
+    .mobile-fila-card p {
+        margin: 0 0 18px;
+        color: var(--muted);
+        font-size: 0.92rem;
+        line-height: 1.4;
+    }
+
+    .mobile-fila-card input {
+        margin-bottom: 10px;
+        text-align: center;
+    }
+
+    .mobile-fila-card button {
+        width: 100%;
+        background: linear-gradient(135deg, var(--green), #06c85a);
+        color: var(--white);
+    }
+
+    .mobile-fila-msg {
+        min-height: 22px;
+        margin-top: 14px;
+        font-size: 0.86rem;
+        font-weight: 800;
+        color: var(--yellow-soft);
+        line-height: 1.4;
+    }
+
+    .photo-frame {
+        position: relative;
+        height: 260px;
+        border-radius: 18px;
+        overflow: hidden;
+        margin-top: 12px;
+        background:
+            linear-gradient(135deg, rgba(0, 39, 118, 0.75), rgba(0, 0, 0, 0.45)),
+            repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.055) 0 1px, transparent 1px 9px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1);
+    }
+
+    .photo-frame::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        background:
+            radial-gradient(circle at 20% 0%, rgba(255, 223, 0, 0.20), transparent 35%),
+            linear-gradient(180deg, transparent 60%, rgba(0, 0, 0, 0.45));
+        z-index: 5;
+    }
+
+    .birthday-hat {
+        position: absolute;
+        top: 8px;
+        right: 10px;
+        z-index: 10;
+        font-size: 2.2rem;
+        transform: rotate(12deg);
+        filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.45));
+    }
+
+    .photo-slider {
+        width: 100%;
+        height: 100%;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .photo-slider img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        opacity: 0;
+        transform: translateX(-100%);
+        transition: opacity 900ms ease, transform 900ms ease;
+    }
+
+    .photo-slider img.active {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+    .photo-slider img.exit {
+        opacity: 0;
+        transform: translateX(100%);
+    }
+
+    .photo-caption {
+        position: absolute;
+        left: 12px;
+        right: 12px;
+        bottom: 10px;
+        z-index: 10;
+        color: var(--yellow-soft);
+        font-size: 0.78rem;
+        font-weight: 900;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        text-shadow: 0 3px 8px rgba(0, 0, 0, 0.7);
+    }
+
+    footer {
+        grid-column: 1/-1;
+        text-align: center;
+        color: var(--muted);
+        font-size: 0.9rem;
+        padding: 6px 0 2px;
+    }
+
+    .loading-dots::after {
+        content: "";
+        animation: dots 1.2s steps(4, end) infinite;
+    }
+
+    @keyframes dots {
+        0% {
+            content: "";
+        }
+
+        25% {
+            content: ".";
+        }
+
+        50% {
+            content: "..";
+        }
+
+        75% {
+            content: "...";
+        }
+
+        100% {
+            content: "";
+        }
+    }
+
+    @media (min-width:1400px) {
+        .app {
+            max-width: 1420px;
+        }
+
+        .photo-frame {
+            height: 340px;
+        }
+
+        .qr-code-img-header {
+            width: 64px;
+            height: 64px;
+        }
+
+        .qr-header-card {
+            padding: 10px 14px 10px 10px;
+        }
+
+        .qr-header-card span {
+            font-size: 0.74rem;
+        }
+    }
+
+    @media (max-width:980px) {
+        body {
+            padding: 18px;
+        }
+
+        .app {
+            grid-template-columns: 1fr;
+        }
+
+        header {
+            grid-template-columns: 1fr;
+        }
+
+        .qr-header-card {
+            justify-self: start;
+        }
+
+        .right {
+            position: static;
+        }
+    }
+
+    @media (max-width:620px) {
+        body {
+            padding: 12px;
+        }
+
+        header,
+        .left,
+        .right {
+            border-radius: 20px;
+        }
+
+        header {
+            padding: 18px;
+        }
+
+        .search-panel {
+            grid-template-columns: 1fr 1fr;
+        }
+
+        #q {
+            grid-column: 1/-1;
+        }
+
+        button {
+            width: 100%;
+        }
+
+        .results {
+            grid-template-columns: 1fr;
+        }
+
+        .status-row {
+            align-items: flex-start;
+            flex-direction: column;
+        }
+
+        .score-label {
+            align-items: flex-start;
+            flex-direction: column;
+        }
+    }
+</style>
 </head>
 
 <body>
-  <div class="app">
+    <div class="app">
 
-    <header>
-      <div class="hero">
-        <div class="badge">
-          <span class="live-dot"></span>
-          Ao vivo da torcida
+        <header>
+            <div class="hero">
+                <div class="badge">
+                    <span class="live-dot"></span>
+                    Ao vivo da festa
+                </div>
+
+                <h1>Karaocota 🎶</h1>
+
+                <p class="subtitle">
+                    Escolha a música, solte a voz e entre no clima da festa junina. Aqui é fogueira,
+                    forró, alegria e muita animação entre os amigos.
+                </p>
+            </div>
+
+            <a id="enviarFotoLink" class="qr-header-card" href="#" target="_blank" rel="noopener">
+                <img id="qrFotoImg" class="qr-code-img-header" alt="QR Code para enviar fotos" />
+                <span>Aponte a câmera<br>e envie sua foto</span>
+            </a>
+
+            <div class="search-panel" aria-label="Busca de músicas no YouTube">
+                <input id="q" type="search" placeholder="Pesquisar música para cantar..." autocomplete="off"
+                    aria-label="Pesquisar música" />
+                <button id="searchBtn" type="button">Buscar 📣</button>
+                <button id="sugerirBtn" type="button" title="Sugerir uma música aleatória">🎲</button>
+            </div>
+        </header>
+
+        <main class="left">
+            <div class="section-title">
+                <strong>Palco da festa</strong>
+                <span>Junina e animada</span>
+            </div>
+
+            <div class="player-shell">
+                <div class="player-wrap">
+                    <div id="player"></div>
+                </div>
+            </div>
+
+            <div class="status-row">
+                <div class="now-playing" id="nowPlaying">
+                    Nenhuma música selecionada ainda.
+                </div>
+                <div class="arena-chip">Modo quadrilha 🎶</div>
+            </div>
+
+            <div class="feedback" id="feedback">
+                Pesquise uma música para começar a animação da festa.
+            </div>
+
+            <section class="results" id="results" aria-label="Resultados da busca"></section>
+        </main>
+
+        <aside class="right">
+
+            <section class="score-box photo-box">
+                <div class="score-label">
+                    <strong>Memórias da festa</strong>
+                    <em>Fotos da galera</em>
+                </div>
+
+                <div class="photo-frame">
+                    <div class="birthday-hat">🎉</div>
+
+                    <div class="photo-slider" id="photoSlider"></div>
+
+                    <div class="photo-caption">
+                        Guardando os melhores momentos
+                    </div>
+                </div>
+            </section>
+
+            <section class="score-box">
+                <div class="score-label">
+                    <strong>Nota da Folia</strong>
+                    <em>Placar oficial</em>
+                </div>
+
+                <div class="scoreboard">
+                    <div class="big-score" id="lastScore">—</div>
+                    <div class="points">pontos</div>
+                </div>
+
+                <div class="small" id="lastMsg">
+                    A próxima performance pode virar replay da noite.
+                </div>
+            </section>
+
+            <section class="score-box">
+                <div class="score-label">
+                    <strong>Fila da Quadrilha</strong>
+                    <em id="filaCount">0 na fila</em>
+                </div>
+
+                <div class="fila-form">
+                    <input id="filaNome" type="text" placeholder="Seu nome" autocomplete="off" />
+                    <input id="filaMusica" type="text" placeholder="Música que quer cantar" autocomplete="off" />
+                    <button id="filaEntrarBtn" type="button">Entrar na fila 🙋</button>
+                </div>
+
+                <div class="fila-list" id="filaList"></div>
+
+                <button id="filaChamarBtn" class="fila-chamar-btn" type="button">
+                    Chamar próximo 🎤
+                </button>
+
+                <div class="fila-banner" id="filaBanner"></div>
+            </section>
+
+            <section class="score-box">
+                <div class="score-label">
+                    <strong>Histórico da Folia</strong>
+                    <em>Apresentações</em>
+                </div>
+
+                <button id="limparHistoricoBtn" class="history-clear-btn" type="button">
+                    🗑️ Limpar histórico
+                </button>
+
+                <div class="history-list" id="history"></div>
+            </section>
+        </aside>
+
+        <footer>
+            Criado por Jota — Hoje é fogueira, forró e música no coração 🎶✨
+        </footer>
+
+    </div>
+
+    <div class="mobile-fila-overlay" id="mobileFilaOverlay">
+        <div class="mobile-fila-card">
+            <div class="mobile-fila-emoji">�</div>
+            <h2>Karaocota</h2>
+            <p>Entre na fila e já já é a sua vez de cantar na festa!</p>
+
+            <input id="filaMobNome" type="text" placeholder="Seu nome" autocomplete="off" />
+            <input id="filaMobMusica" type="text" placeholder="Música que quer cantar" autocomplete="off" />
+            <button id="filaMobBtn" type="button">Entrar na fila 🙋</button>
+
+            <div class="mobile-fila-msg" id="filaMobMsg"></div>
         </div>
+    </div>
 
-        <h1>Karalhokê do Allan 🏳️‍🌈🎤</h1>
+    <script src="https://www.youtube.com/iframe_api"></script>
 
-        <p class="subtitle">
-          Escolha a música, solte a voz e entre no clima do Brasil. Aqui é arquibancada,
-          emoção olímpica e resenha entre amigos.
-        </p>
-      </div>
+    <script>
+        const YT_API_KEY = "AIzaSyAjeqfNjSBkSh_4d4y7igxxJdSVqOQPgiw";
 
-      <div class="search-panel" aria-label="Busca de músicas no YouTube">
-        <input
-          id="q"
-          type="search"
-          placeholder="Pesquisar música para cantar..."
-          autocomplete="off"
-          aria-label="Pesquisar música"
-        />
-        <button id="searchBtn" type="button">Buscar 📣</button>
-      </div>
-    </header>
+        const MAX_RESULTS = 10;
+        const STORAGE_KEY = "karaoke_festa_junina";
 
-    <main class="left">
-      <div class="section-title">
-        <strong>Arena musical</strong>
-        <span>Brasil em campo</span>
-      </div>
+        const DRIVE_API_KEY = "AIzaSyBcemYj70x7JFywmLPlPYL-Enk7eUqjVHo";
+        const DRIVE_FOLDER_ID = "1kH2PhB63I118yb0PtAtcYGk15YmeuCRj";
+        const DRIVE_UPLOAD_LINK = "https://drive.google.com/drive/folders/1kH2PhB63I118yb0PtAtcYGk15YmeuCRj";
 
-      <div class="player-shell">
-        <div class="player-wrap">
-          <div id="player"></div>
-        </div>
-      </div>
+        const fotosFallback = [
+            "https://imgur.com/nNYjkUt.png",
+        ];
 
-      <div class="status-row">
-        <div class="now-playing" id="nowPlaying">
-          Nenhuma música selecionada ainda.
-        </div>
-        <div class="arena-chip">Modo torcida 🇧🇷</div>
-      </div>
+        const TEMPO_FOTO = 6000;
+        const ATUALIZAR_FOTOS_A_CADA = 30000;
 
-      <div class="feedback" id="feedback">
-        Pesquise uma música para começar o aquecimento da torcida.
-      </div>
 
-      <section class="results" id="results" aria-label="Resultados da busca"></section>
-    </main>
+        const SUGESTOES_KARAOKE = [
+            "Evidências Chitãozinho e Xororó",
+            "Deus e Eu no Sertão Ana Castela",
+            "Show das Poderosas Anitta",
+            "Segue o Seco Melly",
+            "Não Existe Amor em SP Mc Kevin",
+            "Ai Se Eu Te Pego Michel Teló",
+            "Erro Gustavo Mioto",
+            "Vidinha de Balada Zé Neto e Cristiano",
+            "Modo Turbo Simone Mendes",
+            "Envolver Anitta",
+            "Malandramente Vitin Coragem",
+            "Cheia de Manias Raça Negra",
+            "Danado de Bom Ávine Vinny",
+            "Reginalda Fabiana Cambota",
+            "Batidão Romântico",
+            "Garota de Ipanema",
+            "É o Amor Zezé Di Camargo e Luciano",
+            "Bolo de Roupa Zé Vaqueiro",
+            "Dias Melhores Jota Quest",
+            "Como é Grande o Meu Amor por Você Roberto Carlos",
+            "Deus e Eu no Sertão Ana Castela",
+            "Evidências Chitãozinho e Xororó",
+            "Boate Azul Bruno e Marrone",
+            "Nosso Quadro Ana Castela",
+            "Leão Marília Mendonça",
+            "Erro Gostoso Simone Mendes",
+            "50 Reais Naiara Azevedo",
+            "Festa no Apê Latino",
+            "Meteoro Luan Santana",
+            "Camaro Amarelo Munhoz e Mariano",
+            "Batom de Cereja Israel e Rodolffo",
+            "Liberdade Provisória Henrique e Juliano",
+            "Pipoco Ana Castela",
+            "Roça em Mim Ana Castela",
+            "Esqueça-me Se For Capaz Marília Mendonça",
+            "Infiel Marília Mendonça",
+            "Eu Sei De Cor Marília Mendonça",
+            "Todo Mundo Vai Sofrer Marília Mendonça",
+            "Medo Bobo Maiara e Maraisa",
+            "Aí Eu Bebo Maiara e Maraisa",
+            "Ouvi Dizer Melim",
+            "Bohemian Rhapsody Queen",
+            "Domingo no Parque Gilberto Gil",
+            "Diamonds Rihanna",
+            "Ocean Eyes Billie Eilish",
+            "Vai Malandra Anitta",
+            "Águas de Março Elis Regina e Tom Jobim",
+            "Gasolina Daddy Yankee",
+            "I Want It That Way Backstreet Boys",
+            "Linda Roupa Nova",
+            "Eu Era Um Lobisomem Juvenil Legião Urbana",
+            "Felicidade Seu Jorge",
+            "Melhor Eu Ir Grupo Menos é Mais",
+            "I Wanna Dance With Somebody Whitney Houston",
+            "Scar Tissue Red Hot Chili Peppers",
+            "Whisky a Go Go Roupa Nova",
+            "Don't Stop Til You Get Enough Michael Jackson",
+            "Flor e o Beija-Flor Henrique e Juliano",
+            "Billie Jean Michael Jackson",
+            "New York New York Frank Sinatra",
+            "Balada Gustavo Lima",
+            "Detalhes Roberto Carlos",
+            "Dois Corações Melim",
+            "Amor de Que Simone Mendes",
+            "Gatinha Assanhada Gusttavo Lima",
+            "A Whole New World Aladdin",
+            "Englishman In New York Sting",
+            "Lapada Dela Grupo Menos é Mais",
+            "Fricote Luiz Caldas",
+            "Smells Like Teen Spirit Nirvana",
+            "Mina do Condomínio Seu Jorge",
+            "Volta Pra Mim Roupa Nova",
+            "Houdini Dua Lipa",
+            "Always Remember Us This Way Lady Gaga",
+            "Anna Julia Los Hermanos",
+            "Cobaia Lauana Prado",
+            "Can You Feel The Love Tonight Elton John",
+            "Zé do Caroço Leci Brandão",
+            "Peaches Justin Bieber",
+            "Natasha Capital Inicial",
+            "Photograph Ed Sheeran",
+            "Sozinho Caetano Veloso",
+            "Someone Like You Adele",
+            "Coração Bobo Alceu Valença",
+            "What Was I Made For Billie Eilish",
+            "Livin La Vida Loca Ricky Martin",
+            "Johnny B Goode Chuck Berry",
+            "Chalana Almir Sater",
+            "A Maior Saudade Henrique e Juliano",
+            "Seguindo No Trem Azul Roupa Nova",
+            "Modo Turbo Luisa Sonza Anitta Pabllo Vittar",
+            "Que Bloco É Esse Ilê Aiyê",
+            "Carta Aos Missionários Uns e Outros",
+            "Garçom Reginaldo Rossi",
+            "Wave Tom Jobim",
+            "Die For You The Weeknd",
+            "Bloqueado Gustavo Lima",
+            "É Tarde Demais Raça Negra",
+            "Crazy In Love Beyonce",
+            "Stairway To Heaven Led Zeppelin",
+            "Party In The USA Miley Cyrus",
+            "Gimme More Britney Spears",
+            "A Fórmula do Amor Kid Abelha",
+            "We Found Love Rihanna",
+            "Work Rihanna",
+            "Grenade Bruno Mars",
+            "Sorte Grande Ivete Sangalo",
+            "Let It Be The Beatles",
+            "Sonhei Com Você Milionário e José Rico",
+            "The Real Slim Shady Eminem",
+            "Don't Go Breaking My Heart Elton John",
+            "Bamboleo Gipsy Kings",
+            "Acima do Sol Skank",
+            "Beauty and the Beast Celine Dion",
+            "W Brasil Jorge Ben Jor",
+            "Amiga da Minha Mulher Seu Jorge",
+            "Cruel Summer Taylor Swift",
+            "It's Gonna Be Me NSYNC",
+            "Coração Espinhado Grupo Menos é Mais",
+            "Everybody Backstreet Boys",
+            "Danço e Balanço É o Tchan",
+            "Baby One More Time Britney Spears",
+            "Stay Justin Bieber e The Kid LAROI",
+            "Stay Rihanna",
+            "When I Was Your Man Bruno Mars",
+            "Smooth Criminal Michael Jackson",
+            "I Want To Break Free Queen",
+            "Será Legião Urbana",
+            "Que Pena Que Acabou Gusttavo Lima",
+            "Hips Don't Lie Shakira",
+            "Lanterna dos Afogados Paralamas do Sucesso",
+            "Something The Beatles",
+            "Asa Branca Luiz Gonzaga",
+            "Vento no Litoral Legião Urbana",
+            "We Are The Champions Queen",
+            "Que Maravilha Jorge Ben Jor",
+            "Champagne Supernova Oasis",
+            "We Are Carnaval Ivete Sangalo",
+            "Evidências Originais Chitãozinho e Xororó",
+            "All Star Nando Reis",
+            "Kuduro Latino",
+            "Maravilha de Sentimento Raça Negra",
+            "Love Of My Life Queen",
+            "Come Together The Beatles",
+            "Chuck Berry You Never Can Tell Gil",
+            "Pagode Russo Luiz Gonzaga",
+            "Hey Jude The Beatles",
+            "Roxanne The Police",
+            "Rain On Me Lady Gaga",
+            "I Can't Help Falling in Love Elvis Presley",
+            "Meu Jeito de Amar Ferrugem",
+            "Vontade de Morder Você Simone e Simaria",
+            "Climatizar Ferrugem",
+            "Blue Suede Shoes Elvis Presley",
+            "The Winner Takes It All ABBA",
+            "We Will Rock You Queen",
+            "Corcovado Tom Jobim",
+            "Palco Gilberto Gil",
+            "Péssimo Negócio Dilsinho",
+            "Velocidade da Luz Grupo Revelação",
+            "Primeiros Erros Kiko Zambianchi",
+            "Californication Red Hot Chili Peppers",
+            "Que País É Este Legião Urbana",
+            "Coração Cigano Luan Santana",
+            "Quando o Telefone Toca Raça Negra",
+            "La Camisa Negra Juanes",
+            "Cem Mil Luan Santana",
+            "Castle On The Hill Ed Sheeran",
+            "Greatest Love Of All Whitney Houston",
+            "Olhos Vermelhos Capital Inicial",
+            "Beijinho no Ombro Valesca Popozuda",
+            "Hero Enrique Iglesias",
+            "Só Hoje Jota Quest",
+            "Dormi na Praça Bruno e Marrone",
+            "Anunciação Alceu Valença",
+            "Deixa Acontecer Grupo Revelação",
+            "Bandolins Osvaldo Montenegro",
+            "Fui Fiel Gusttavo Lima",
+            "Amigo Roberto Carlos",
+            "Alegria Alegria Caetano Veloso",
+            "Shake It Off Taylor Swift",
+            "Isn't She Lovely Stevie Wonder",
+            "Easy On Me Adele",
+            "País Tropical Jorge Ben Jor",
+            "Bad Michael Jackson",
+            "Chove Chuva Jorge Ben Jor",
+            "Pintura Íntima Kid Abelha",
+            "O Leãozinho Caetano Veloso",
+            "Wannabe Spice Girls",
+            "Metade Osvaldo Montenegro",
+            "Starboy The Weeknd",
+            "Anti-Hero Taylor Swift",
+            "Dias Melhores Jota Quest",
+            "Dancing Queen ABBA",
+            "Billie Eilish Bad Guy Billie Eilish",
+            "Womanizer Britney Spears",
+            "Jailhouse Rock Elvis Presley",
+            "Diariamente Nando Reis",
+            "Try Everything Shakira",
+            "Você É Linda Caetano Veloso",
+            "Man In The Mirror Michael Jackson",
+            "Ai Se Eu Te Pego Michel Teló",
+            "Estrada da Vida Milionário e José Rico",
+            "Andar Com Fé Gilberto Gil",
+            "Ti Ti Ti Arlindo Cruz",
+            "Just The Way You Are Bruno Mars",
+            "Blinding Lights The Weeknd",
+            "Luz dos Olhos Nando Reis",
+            "Roll Over Beethoven Chuck Berry",
+            "Part Of Your World Pequena Sereia",
+            "22 Taylor Swift",
+            "Rock With You Michael Jackson",
+            "Tiny Dancer Elton John",
+            "Don't Stop Me Now Queen",
+            "Ciumeira Marília Mendonça",
+            "Under The Bridge Red Hot Chili Peppers",
+            "Parado No Bailão MC L da 20",
+            "Geração Coca-Cola Legião Urbana",
+            "Brincar de Ser Feliz Chitãozinho e Xororó",
+            "Black Or White Michael Jackson",
+            "Meu Abrigo Melim",
+            "Careless Whisper George Michael",
+            "La Tortura Shakira",
+            "La Isla Bonita Madonna",
+            "Bola Rebola Anitta e Tropkillaz",
+            "Best Of You Foo Fighters",
+            "Burguesinha Seu Jorge",
+            "Last Christmas Wham",
+            "Waterloo ABBA",
+            "Do Seu Lado Jota Quest",
+            "Sign Of The Times Harry Styles",
+            "Ilha Luan Santana",
+            "Lepo Lepo Psirico",
+            "Whenever Wherever Shakira",
+            "Doce Paixão Raça Negra",
+            "Save Your Tears The Weeknd",
+            "Alagados Paralamas do Sucesso",
+            "Meu Erro Paralamas do Sucesso",
+            "Thriller Michael Jackson",
+            "Style Taylor Swift",
+            "Come As You Are Nirvana",
+            "Everlong Foo Fighters",
+            "Malandragem Cássia Eller",
+            "Killer Queen Queen",
+            "Halo Beyonce",
+            "Cheia de Manias Raça Negra",
+            "Vem Meu Amor Banda Eva",
+            "Meu Erro Paralamas",
+            "Levada Louca Banda Eva",
+            "Escreve Aí Luan Santana",
+            "Bijuteria Bruno e Marrone",
+            "24K Magic Bruno Mars",
+            "Feliz Navidad Jose Feliciano",
+            "How Far I'll Go Moana",
+            "My Way Frank Sinatra",
+            "Telefone Mudo Trio Parada Dura",
+            "Bad Romance Lady Gaga",
+            "The Power Of Love Celine Dion",
+            "Here Comes The Sun The Beatles",
+            "Lover Taylor Swift",
+            "Giz Legião Urbana",
+            "New Rules Dua Lipa",
+            "Bailando Enrique Iglesias",
+            "Festa Ivete Sangalo",
+            "Superstition Stevie Wonder",
+            "Beat It Michael Jackson",
+            "Karma Police Radiohead",
+            "De Quem É A Culpa Marília Mendonça",
+            "Macarena Los Del Rio",
+            "Tic Tic Tac Carrapicho",
+            "Antologia Shakira",
+            "Mas Que Nada Jorge Ben Jor",
+            "Levitating Dua Lipa",
+            "Velha Infância Tribalistas",
+            "Olha a Explosão MC Kevinho",
+            "Wake Me Up Before You Go Go Wham",
+            "O Bêbado e a Equilibrista Elis Regina",
+            "Vogue Madonna",
+            "Rocket Man Elton John",
+            "Endless Love Diana Ross e Lionel Richie",
+            "Let It Go Idina Menzel",
+            "Dance The Night Dua Lipa",
+            "Desperado Eagles",
+            "Wonderwall Oasis",
+            "Blank Space Taylor Swift",
+            "Primeiros Erros Capital Inicial",
+            "Twist and Shout The Beatles",
+            "Break My Soul Beyonce",
+            "Que Se Chama Amor Raça Negra",
+            "Inventor dos Amores Gusttavo Lima",
+            "Circle Of Life Elton John",
+            "Lithium Nirvana",
+            "Refém Dilsinho",
+            "Gelo Melim",
+            "Without Me Eminem",
+            "Deus Me Livre Raça Negra",
+            "Everytime Britney Spears",
+            "Otherside Red Hot Chili Peppers",
+            "Zé da Recaída Gusttavo Lima",
+            "Hung Up Madonna",
+            "Me Namora Bezerra da Silva",
+            "Graveto Marília Mendonça",
+            "O Céu Explica Tudo Dilsinho",
+            "À Sua Maneira Capital Inicial",
+            "Fields Of Gold Sting",
+            "Shape of You Ed Sheeran",
+            "Morena Luan Santana",
+            "Chiquitita ABBA",
+            "Garota Nacional Skank",
+            "10 Por Cento Maiara e Maraisa",
+            "Arerê Banda Eva",
+            "Fácil Jota Quest",
+            "Love Me Tender Elvis Presley",
+            "I Just Called To Say I Love You Stevie Wonder",
+            "Don't Look Back In Anger Oasis",
+            "Como Eu Quero Kid Abelha",
+            "Olha Pro Céu Luiz Gonzaga",
+            "Skyfall Adele",
+            "Carolina Seu Jorge",
+            "Hello Adele",
+            "Talking To The Moon Bruno Mars",
+            "Sorte Que Cê Beija Bem Maiara e Maraisa",
+            "La Bamba Ritchie Valens",
+            "Ralando o Tchan Tchan",
+            "I Want To Hold Your Hand The Beatles",
+            "Say You'll Be There Spice Girls",
+            "Killing Me Softly Fugees",
+            "All Night Long Lionel Richie",
+            "Sorry Justin Bieber",
+            "Every Breath You Take The Police",
+            "Girassol Alceu Valença",
+            "Homem de Família Gustavo Lima",
+            "Just Dance Lady Gaga",
+            "Rebolation Parangolé",
+            "Human Nature Michael Jackson",
+            "Whole Lotta Love Led Zeppelin",
+            "Amor Maior Jota Quest",
+            "Vem Andar Comigo Jota Quest",
+            "Loka Anitta e Simone e Simaria",
+            "Say You Say Me Lionel Richie",
+            "Stand By Me Ben E King",
+            "Vou Botar Teu Nome na Macumba Tchan",
+            "Morena Tropicana Alceu Valença",
+            "Sinônimos Chitãozinho e Xororó",
+            "Arranhão Henrique e Juliano",
+            "Mamma Mia ABBA",
+            "I Will Always Love You Whitney Houston",
+            "Melhor Eu Ir Péricles",
+            "Don't Start Now Dua Lipa",
+            "Message In A Bottle The Police",
+            "Casa no Campo Elis Regina",
+            "Flowers Miley Cyrus",
+            "Yesterday The Beatles",
+            "Wrecking Ball Miley Cyrus",
+            "Hoje Eu Tô Solteira Maraisa",
+            "It's My Life Bon Jovi",
+            "My Girl The Temptations",
+            "Garota Nota 100 Latino",
+            "Under The Sea Pequena Sereia",
+            "Shape Of My Heart Sting",
+            "Sinto Sua Falta Ferrugem",
+            "Radio Ga Ga Queen",
+            "Lista Osvaldo Montenegro",
+            "Rolling in the Deep Adele",
+            "Oops I Did It Again Britney Spears",
+            "Baby Justin Bieber",
+            "Despacito Luis Fonsi",
+            "Show das Poderosas Anitta",
+            "Quando o Mel é Bom Simone e Simaria",
+            "Faroeste Caboclo Legião Urbana",
+            "Esperando Na Janela Gilberto Gil",
+            "Dona Roupa Nova",
+            "My Heart Will Go On Celine Dion",
+            "Chorando Se Foi Kaoma",
+            "Supera Marília Mendonça",
+            "Dois Rios Skank",
+            "Imagine John Lennon",
+            "Perfect Ed Sheeran",
+            "My Way Limp Bizkit",
+            "Tempo Perdido Legião Urbana",
+            "Like a Prayer Madonna",
+            "Take It Easy Eagles",
+            "Fly Me To The Moon Frank Sinatra",
+            "Hakuna Matata Elton John",
+            "Sweet Child O Mine Guns N Roses",
+            "Poeira Ivete Sangalo",
+            "La Vie En Rose Edith Piaf",
+            "Locked Out Of Heaven Bruno Mars",
+            "Vagalumes Pollo",
+            "Happier Than Ever Billie Eilish",
+            "Love Yourself Justin Bieber",
+            "Pais e Filhos Legião Urbana",
+            "Umbrella Rihanna",
+            "Envolver Anitta",
+            "Como Nossos Pais Elis Regina",
+            "Desafinado João Gilberto",
+            "Eva Banda Eva",
+            "Chega de Saudade João Gilberto",
+            "You Belong With Me Taylor Swift",
+            "Under Pressure Queen e David Bowie",
+            "Hello Lionel Richie",
+            "Faith George Michael",
+            "Xote das Meninas Luiz Gonzaga",
+            "Maria Ricky Martin",
+            "No Scrubs TLC",
+            "Como É Grande O Meu Amor Por Você Roberto Carlos",
+            "Lambada Kaoma",
+            "Physical Dua Lipa",
+            "Fio de Cabelo Chitãozinho e Xororó",
+            "Daqui Pra Sempre Manu Bahtidão e Simone Mendes",
+            "Material Girl Madonna",
+            "Taj Mahal Jorge Ben Jor",
+            "Waka Waka Shakira",
+            "Garota de Ipanema Tom Jobim",
+            "Single Ladies Beyonce",
+            "Love Story Taylor Swift",
+            "Emoções Roberto Carlos",
+            "Poker Face Lady Gaga",
+            "Coração Partido Grupo Menos é Mais",
+            "Na Moral Jota Quest",
+            "Cigana Raça Negra",
+            "Livin On A Prayer Bon Jovi",
+            "Hotel California Eagles",
+            "Bye Bye Bye NSYNC",
+            "Tocando em Frente Almir Sater",
+            "Meiga e Abusada Anitta",
+            "Uptown Funk Bruno Mars",
+            "Tempo Rei Gilberto Gil",
+            "Fascinação Elis Regina",
+            "Vingança Luan Santana",
+            "O Sol Jota Quest",
+            "Volare Gipsy Kings",
+            "We Don't Talk About Bruno Encanto",
+            "Passe Em Casa Tribalistas",
+            "I'm Still Standing Elton John",
+            "Penhasco Luisa Sonza",
+            "Segura o Tchan Tchan",
+            "Suspicious Minds Elvis Presley",
+            "Aquele Abraço Gilberto Gil",
+            "Because You Loved Me Celine Dion",
+            "What a Wonderful World Louis Armstrong",
+            "Beleza Rara Banda Eva",
+            "Your Song Elton John",
+            "Apelido Carinhoso Gustavo Lima",
+            "Monte Castelo Legião Urbana",
+            "As It Was Harry Styles",
+            "Somebody To Love Queen",
+            "Cachorrinhas Luisa Sonza",
+            "Quase Sem Querer Legião Urbana",
+            "All By Myself Celine Dion",
+            "Like a Virgin Madonna",
+            "Lovely Billie Eilish",
+            "Toxic Britney Spears",
+            "Baile de Favela MC João",
+            "Thinking Out Loud Ed Sheeran",
+            "Cuida Bem Dela Henrique e Juliano",
+            "Can't Feel My Face The Weeknd",
+            "Set Fire To The Rain Adele",
+            "Bota Na Cabeça Dilsinho",
+            "Chico Luisa Sonza",
+            "Termina Comigo Antes Gustavo Lima",
+            "Choram as Rosas Bruno e Marrone",
+            "Vida Vazia Bruno e Marrone",
+            "Aonde Quer Que Eu Vá Paralamas",
+            "Watermelon Sugar Harry Styles",
+            "Na Hora da Raiva Henrique e Juliano",
+            "Shallow Lady Gaga",
+            "Remember Me Coco",
+            "Lose Yourself Eminem",
+            "Cheiro da Carolina Luiz Gonzaga",
+            "Waterfalls TLC",
+            "Pirata e Tesouro Ferrugem",
+            "Balada Boa Gusttavo Lima",
+            "Por Enquanto Cássia Eller",
+            "Eduardo e Mônica Legião Urbana",
+            "Creep Radiohead",
+            "Vidinha de Balada Henrique e Juliano",
+            "La Belle de Jour Alceu Valença",
+            "Cardigan Taylor Swift",
+            "Viva La Vida Coldplay",
+            "Yellow Coldplay",
+            "Fix You Coldplay",
+            "Paradise Coldplay",
+            "Adventure Of A Lifetime Coldplay",
+            "Clocks Coldplay",
+            "Someone Like You Van Morrison",
+            "Brown Eyed Girl Van Morrison",
+            "Sweet Caroline Neil Diamond",
+            "I'm Yours Jason Mraz",
+            "Lucky Jason Mraz",
+            "Riptide Vance Joy",
+            "Ho Hey The Lumineers",
+            "Counting Stars OneRepublic",
+            "Apologize OneRepublic",
+            "Secrets OneRepublic",
+            "Boulevard Of Broken Dreams Green Day",
+            "American Idiot Green Day",
+            "Basket Case Green Day",
+            "Wake Me Up When September Ends Green Day",
+            "Mr Brightside The Killers",
+            "Somebody Told Me The Killers",
+            "Human The Killers",
+            "Use Somebody Kings Of Leon",
+            "Sex On Fire Kings Of Leon",
+            "Radioactive Imagine Dragons",
+            "Believer Imagine Dragons",
+            "Demons Imagine Dragons",
+            "Thunder Imagine Dragons",
+            "Natural Imagine Dragons",
+            "High Hopes Panic At The Disco",
+            "House Of The Rising Sun The Animals",
+            "Lean On Me Bill Withers",
+            "Ain't No Sunshine Bill Withers",
+            "I Want You Back Jackson 5",
+            "ABC Jackson 5",
+            "Gimme Gimme Gimme ABBA",
+            "Take On Me A-ha",
+            "Sweet Dreams Eurythmics",
+            "Everybody Talks Neon Trees",
+            "Shut Up and Dance Walk The Moon",
+        ];
 
-    <aside class="right">
+        let ultimaSugestao = "";
 
-      <section class="score-box photo-box">
-        <div class="score-label">
-          <strong>Allan Peituda</strong>
-          <em>Gostosão do Dia</em>
-        </div>
+        // ===== FILA DE CANTO =====
+        const FILA_STORAGE_KEY = STORAGE_KEY + "_fila";
+        let fila = JSON.parse(localStorage.getItem(FILA_STORAGE_KEY) || "[]");
 
-        <div class="photo-frame">
-          <div class="birthday-hat">🥳</div>
+        let player;
+        let currentTitle = "";
 
-          <div class="photo-slider" id="photoSlider"></div>
+        const searchInput = document.getElementById("q");
+        const searchBtn = document.getElementById("searchBtn");
+        const sugerirBtn = document.getElementById("sugerirBtn");
+        const resultsBox = document.getElementById("results");
+        const feedbackBox = document.getElementById("feedback");
+        const nowPlayingBox = document.getElementById("nowPlaying");
+        const lastScoreBox = document.getElementById("lastScore");
+        const lastMsgBox = document.getElementById("lastMsg");
+        const historyBox = document.getElementById("history");
+        const photoSlider = document.getElementById("photoSlider");
+        const filaNomeInput = document.getElementById("filaNome");
+        const filaMusicaInput = document.getElementById("filaMusica");
+        const filaEntrarBtn = document.getElementById("filaEntrarBtn");
+        const filaChamarBtn = document.getElementById("filaChamarBtn");
+        const filaList = document.getElementById("filaList");
+        const filaCount = document.getElementById("filaCount");
+        const filaBanner = document.getElementById("filaBanner");
 
-          <div class="photo-caption">
-            Passando os melhores momentos
-          </div>
-        </div>
-      </section>
+        const history = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
 
-      <section class="score-box">
-        <div class="score-label">
-          <strong>Nota da Torcida</strong>
-          <em>Placar oficial</em>
-        </div>
-
-        <div class="scoreboard">
-          <div class="big-score" id="lastScore">—</div>
-          <div class="points">pontos</div>
-        </div>
-
-        <div class="small" id="lastMsg">
-          A próxima performance pode virar replay da noite.
-        </div>
-      </section>
-
-      <section class="score-box">
-        <div class="score-label">
-          <strong>Placar das Apresentações</strong>
-          <em>Histórico</em>
-        </div>
-
-        <div class="history-list" id="history"></div>
-      </section>
-    </aside>
-
-    <footer>
-      Criado por Jota — Hoje é Brasil no peito e música na voz 🇧🇷🎶
-    </footer>
-
-  </div>
-
-  <script src="https://www.youtube.com/iframe_api"></script>
-
-  <script>
-    const YT_API_KEY = "AIzaSyAjeqfNjSBkSh_4d4y7igxxJdSVqOQPgiw";
-
-    const MAX_RESULTS = 10;
-    const STORAGE_KEY = "karaoke_torcida_brasil";
-
-    const fotosFesta = [
-  "https://imgur.com/cnZjQ8q.png",
-  "https://imgur.com/3PsxQBP.png",
-  "https://imgur.com/8Tne1UO.png",
-  "https://imgur.com/6V6gBH5.png",
-  "https://imgur.com/34Hypu4.png",
-  "https://imgur.com/JwQ016t.png",
-  "https://imgur.com/CIRh05I.png",
-  "https://imgur.com/t6LbLaA.png",
-  "https://imgur.com/S2CW2U3.png",
-  "https://imgur.com/dNcm3m0.png",
-  "https://imgur.com/8LRznsH.png",
-  "https://imgur.com/jFLycuY.png",
-  "https://imgur.com/ySb6eDL.png",
-  "https://imgur.com/n2GGpzU.png",
-  "https://imgur.com/ETszkr0.png",
-  "https://imgur.com/3JFXRsZ.png",
-  "https://imgur.com/0coBdZZ.png",
-  "https://imgur.com/ds9FtJK.png"
-];
-
-    const TEMPO_FOTO = 6000;
-
-    let player;
-    let currentTitle = "";
-
-    const searchInput = document.getElementById("q");
-    const searchBtn = document.getElementById("searchBtn");
-    const resultsBox = document.getElementById("results");
-    const feedbackBox = document.getElementById("feedback");
-    const nowPlayingBox = document.getElementById("nowPlaying");
-    const lastScoreBox = document.getElementById("lastScore");
-    const lastMsgBox = document.getElementById("lastMsg");
-    const historyBox = document.getElementById("history");
-    const photoSlider = document.getElementById("photoSlider");
-
-    const history = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
-
-    function onYouTubeIframeAPIReady(){
-      player = new YT.Player("player", {
-        playerVars:{
-          rel:0,
-          modestbranding:1
-        },
-        events:{
-          onStateChange
+        function onYouTubeIframeAPIReady() {
+            player = new YT.Player("player", {
+                playerVars: {
+                    rel: 0,
+                    modestbranding: 1
+                },
+                events: {
+                    onStateChange
+                }
+            });
         }
-      });
-    }
 
-    function onStateChange(event){
-      if(event.data === YT.PlayerState.ENDED){
-        finalizarApresentacao();
-      }
-    }
-
-    function setFeedback(message, type = ""){
-      feedbackBox.textContent = message;
-      feedbackBox.className = type ? `feedback ${type}` : "feedback";
-    }
-
-    function setLoading(isLoading){
-      searchBtn.disabled = isLoading;
-      searchBtn.textContent = isLoading ? "Buscando" : "Buscar 📣";
-
-      if(isLoading){
-        searchBtn.classList.add("loading-dots");
-      }else{
-        searchBtn.classList.remove("loading-dots");
-      }
-    }
-
-    function sanitizeTitle(title){
-      const temp = document.createElement("textarea");
-      temp.innerHTML = title;
-      return temp.value;
-    }
-
-    async function buscar(){
-      const termo = searchInput.value.trim();
-
-      if(!termo){
-        setFeedback("Digite o nome de uma música para a torcida começar o aquecimento.", "error");
-        searchInput.focus();
-        return;
-      }
-
-      if(YT_API_KEY === "SUA_CHAVE_DO_YOUTUBE_AQUI"){
-        setFeedback("Insira sua chave da API do YouTube no código para ativar a busca.", "error");
-        return;
-      }
-
-      const query = termo.toLowerCase().includes("karaoke")
-        ? termo
-        : `${termo} karaoke letra`;
-
-      const url = `https://www.googleapis.com/youtube/v3/search?part=snippet&type=video&maxResults=${MAX_RESULTS}&q=${encodeURIComponent(query)}&key=${YT_API_KEY}`;
-
-      setLoading(true);
-      setFeedback("A torcida está procurando os melhores vídeos para você cantar...");
-      resultsBox.innerHTML = "";
-
-      try{
-        const response = await fetch(url);
-
-        if(!response.ok){
-          throw new Error("Falha na resposta da API do YouTube.");
+        function onStateChange(event) {
+            if (event.data === YT.PlayerState.ENDED) {
+                finalizarApresentacao();
+            }
         }
 
-        const data = await response.json();
-
-        if(!data.items || data.items.length === 0){
-          setFeedback("Nenhum resultado encontrado. Tente buscar pelo nome da música e artista.", "error");
-          return;
+        function setFeedback(message, type = "") {
+            feedbackBox.textContent = message;
+            feedbackBox.className = type ? `feedback ${type}` : "feedback";
         }
 
-        renderResults(data.items);
-        setFeedback(`${data.items.length} opções encontradas. Escolha uma e prepare o gogó.`);
-      }catch(error){
-        console.error(error);
-        setFeedback("Não foi possível buscar no YouTube agora. Verifique a chave da API, a conexão ou tente novamente.", "error");
-      }finally{
-        setLoading(false);
-      }
-    }
+        function setLoading(isLoading) {
+            searchBtn.disabled = isLoading;
+            searchBtn.textContent = isLoading ? "Buscando" : "Buscar 📣";
 
-    function renderResults(items){
-      resultsBox.innerHTML = "";
+            if (isLoading) {
+                searchBtn.classList.add("loading-dots");
+            } else {
+                searchBtn.classList.remove("loading-dots");
+            }
+        }
 
-      items.forEach(video => {
-        const title = sanitizeTitle(video.snippet.title);
-        const thumbnail = video.snippet.thumbnails?.medium?.url || video.snippet.thumbnails?.default?.url;
-        const videoId = video.id.videoId;
+        function sanitizeTitle(title) {
+            const temp = document.createElement("textarea");
+            temp.innerHTML = title;
+            return temp.value;
+        }
 
-        if(!videoId) return;
+        async function buscar(termoExterno) {
+            const termo = (termoExterno ?? searchInput.value).trim();
 
-        const card = document.createElement("article");
-        card.className = "result";
-        card.tabIndex = 0;
-        card.setAttribute("role", "button");
-        card.setAttribute("aria-label", `Tocar ${title}`);
+            if (!termo) {
+                setFeedback("Digite o nome de uma música para a festa começar a animar.", "error");
+                searchInput.focus();
+                return;
+            }
 
-        card.innerHTML = `
+            searchInput.value = termo;
+
+            if (YT_API_KEY === "SUA_CHAVE_DO_YOUTUBE_AQUI") {
+                setFeedback("Insira sua chave da API do YouTube no código para ativar a busca.", "error");
+                return;
+            }
+
+            const query = termo.toLowerCase().includes("karaoke")
+                ? termo
+                : `${termo} karaoke letra`;
+
+            const url = `https://www.googleapis.com/youtube/v3/search?part=snippet&type=video&maxResults=${MAX_RESULTS}&q=${encodeURIComponent(query)}&key=${YT_API_KEY}`;
+
+            setLoading(true);
+            setFeedback("A festa está procurando os melhores vídeos para você cantar...");
+            resultsBox.innerHTML = "";
+
+            try {
+                const response = await fetch(url);
+
+                if (!response.ok) {
+                    throw new Error("Falha na resposta da API do YouTube.");
+                }
+
+                const data = await response.json();
+
+                if (!data.items || data.items.length === 0) {
+                    setFeedback("Nenhum resultado encontrado. Tente buscar pelo nome da música e artista.", "error");
+                    return;
+                }
+
+                renderResults(data.items);
+                setFeedback(`${data.items.length} opções encontradas. Escolha uma e prepare o gogó.`);
+            } catch (error) {
+                console.error(error);
+                setFeedback("Não foi possível buscar no YouTube agora. Verifique a chave da API, a conexão ou tente novamente.", "error");
+            } finally {
+                setLoading(false);
+            }
+        }
+
+        function sugerirMusica() {
+            let candidatas = SUGESTOES_KARAOKE.filter(s => s !== ultimaSugestao);
+
+            if (candidatas.length === 0) {
+                candidatas = SUGESTOES_KARAOKE;
+            }
+
+            const escolhida = candidatas[Math.floor(Math.random() * candidatas.length)];
+            ultimaSugestao = escolhida;
+
+            buscar(escolhida);
+            setFeedback(`🎲 Sugestão da casa: "${escolhida}". Bora cantar essa?`);
+        }
+
+        function renderResults(items) {
+            resultsBox.innerHTML = "";
+
+            items.forEach(video => {
+                const title = sanitizeTitle(video.snippet.title);
+                const thumbnail = video.snippet.thumbnails?.medium?.url || video.snippet.thumbnails?.default?.url;
+                const videoId = video.id.videoId;
+
+                if (!videoId) return;
+
+                const card = document.createElement("article");
+                card.className = "result";
+                card.tabIndex = 0;
+                card.setAttribute("role", "button");
+                card.setAttribute("aria-label", `Tocar ${title}`);
+
+                card.innerHTML = `
           <img src="${thumbnail}" alt="">
           <h4 title="${title}">${title}</h4>
         `;
 
-        const playVideo = () => {
-          currentTitle = title;
-          player.loadVideoById(videoId);
+                const playVideo = () => {
+                    currentTitle = title;
+                    player.loadVideoById(videoId);
 
-          lastScoreBox.textContent = "—";
-          lastMsgBox.textContent = "Valendo ponto, medalha moral e grito da galera.";
-          nowPlayingBox.textContent = `Tocando agora: ${title}`;
-          setFeedback("Música carregada. Quando terminar, a Nota da Torcida aparece automaticamente.");
-        };
+                    lastScoreBox.textContent = "—";
+                    lastMsgBox.textContent = "Valendo nota, alegria e o melhor da festa.";
+                    nowPlayingBox.textContent = `Tocando agora: ${title}`;
+                    setFeedback("Música carregada. Quando terminar, a Nota da Folia aparece automaticamente.");
+                };
 
-        card.addEventListener("click", playVideo);
+                card.addEventListener("click", playVideo);
 
-        card.addEventListener("keydown", event => {
-          if(event.key === "Enter" || event.key === " "){
-            event.preventDefault();
-            playVideo();
-          }
-        });
+                card.addEventListener("keydown", event => {
+                    if (event.key === "Enter" || event.key === " ") {
+                        event.preventDefault();
+                        playVideo();
+                    }
+                });
 
-        resultsBox.appendChild(card);
-      });
-    }
-
-    function iniciarFotos(){
-      if(!photoSlider || fotosFesta.length === 0){
-        return;
-      }
-
-      photoSlider.innerHTML = "";
-
-      fotosFesta.forEach((src, index) => {
-        const img = document.createElement("img");
-        img.src = src;
-        img.alt = `Foto da festa ${index + 1}`;
-
-        if(index === 0){
-          img.classList.add("active");
+                resultsBox.appendChild(card);
+            });
         }
 
-        photoSlider.appendChild(img);
-      });
+        let sliderInterval = null;
 
-      const fotos = photoSlider.querySelectorAll("img");
+        function renderizarSlider(fotos) {
+            if (!photoSlider || !fotos || fotos.length === 0) {
+                return;
+            }
 
-      if(fotos.length <= 1){
-        return;
-      }
+            if (sliderInterval) {
+                clearInterval(sliderInterval);
+                sliderInterval = null;
+            }
 
-      let fotoAtual = 0;
+            photoSlider.innerHTML = "";
 
-      setInterval(() => {
-        const fotoAnterior = fotoAtual;
+            fotos.forEach((src, index) => {
+                const img = document.createElement("img");
+                img.src = src;
+                img.alt = `Foto da festa ${index + 1}`;
 
-        fotos[fotoAnterior].classList.remove("active");
-        fotos[fotoAnterior].classList.add("exit");
+                if (index === 0) {
+                    img.classList.add("active");
+                }
 
-        fotoAtual++;
+                photoSlider.appendChild(img);
+            });
 
-        if(fotoAtual >= fotos.length){
-          fotoAtual = 0;
+            const imgs = photoSlider.querySelectorAll("img");
+
+            if (imgs.length <= 1) {
+                return;
+            }
+
+            let fotoAtual = 0;
+
+            sliderInterval = setInterval(() => {
+                const fotoAnterior = fotoAtual;
+
+                imgs[fotoAnterior].classList.remove("active");
+                imgs[fotoAnterior].classList.add("exit");
+
+                fotoAtual++;
+
+                if (fotoAtual >= imgs.length) {
+                    fotoAtual = 0;
+                }
+
+                imgs[fotoAtual].classList.remove("exit");
+                imgs[fotoAtual].classList.add("active");
+
+                setTimeout(() => {
+                    imgs[fotoAnterior].classList.remove("exit");
+                }, 900);
+
+            }, TEMPO_FOTO);
         }
 
-        fotos[fotoAtual].classList.remove("exit");
-        fotos[fotoAtual].classList.add("active");
+        async function carregarFotosDrive() {
+            if (
+                !DRIVE_API_KEY || DRIVE_API_KEY.startsWith("SUA_CHAVE") ||
+                !DRIVE_FOLDER_ID || DRIVE_FOLDER_ID.startsWith("SEU_ID")
+            ) {
+                // Drive ainda não configurado: usa as fotos de reserva.
+                renderizarSlider(fotosFallback);
+                return;
+            }
 
-        setTimeout(() => {
-          fotos[fotoAnterior].classList.remove("exit");
-        }, 900);
+            const url = `https://www.googleapis.com/drive/v3/files?q='${DRIVE_FOLDER_ID}'+in+parents+and+trashed=false&key=${DRIVE_API_KEY}&fields=files(id,name,mimeType)&orderBy=createdTime desc&pageSize=100`;
 
-      }, TEMPO_FOTO);
-    }
+            try {
+                const response = await fetch(url);
 
-    function finalizarApresentacao(){
-      if(!currentTitle){
-        return;
-      }
+                if (!response.ok) {
+                    throw new Error("Falha ao consultar a API do Google Drive.");
+                }
 
-      const notaFinal = 70 + Math.floor(Math.random() * 31);
+                const data = await response.json();
 
-      const frases = [
-        "😌 Afinação opcional, carisma obrigatório!",
-        "🎤 Tecnicamente duvidoso, emocionalmente impecável!",
-        "😂 A voz foi no susto, mas a presença entregou tudo!",
-        "🔥 Não sabemos a nota vocal, mas a autoestima foi 10!",
-        "👏 Errou pouco, brilhou muito, e é isso que importa!",
-        "🎶 A melodia tentou fugir, mas o carisma segurou!",
-        "😎 Cantou como quem confia no próprio marketing!",
-        "✨ A afinação oscilou, mas a lenda nasceu!",
-        "🎤 Foi no talento? Talvez. Na coragem? Com certeza!",
-        "😂 A música sofreu, mas a turma amou!",
-        "🔥 A voz deu umas voltas, mas chegou no destino!",
-        "👏 Não foi playback, foi bravura ao vivo!",
-        "😌 A nota veio, a vergonha não!",
-        "🎶 Afinou na intenção e venceu no carisma!",
-        "🎤 A técnica chorou, mas a plateia aplaudiu!",
-        "😂 Quem entendeu a letra, entendeu. Quem não entendeu, sentiu!",
-        "✨ Presença de palco maior que a grade curricular!",
-        "🔥 Cantou como quem não teme comentários no grupo!",
-        "👏 A melodia balançou, mas não caiu!",
-        "😎 Confiança de artista, preparo de aluno na véspera!",
-        "🎤 O microfone ficou confuso, mas respeitou!",
-        "😂 Foi uma experiência sonora e acadêmica!",
-        "🎶 A música saiu diferente, mas saiu com personalidade!",
-        "🔥 Entregou tudo, inclusive algumas notas inesperadas!",
-        "👏 A turma não pediu bis, mas pensou com carinho!",
-        "😌 A afinação foi freestyle, o carisma foi oficial!",
-        "🎤 O refrão veio forte, o resto veio na amizade!",
-        "😂 Cantou como quem descobriu a letra em tempo real!",
-        "✨ Foi caótico, foi fofo, foi memorável!",
-        "🔥 A energia compensou qualquer detalhe técnico!",
-        "👏 A voz passeou, mas a presença ficou!",
-        "🎶 O tom mudou, mas o espírito venceu!",
-        "😎 Entrou cantor casual, saiu patrimônio da resenha!",
-        "🎤 A nota musical fugiu, mas a nota do site veio!",
-        "😂 Performance digna de print no grupo da turma!",
-        "🔥 Cantou com a segurança de quem não leu o slide!",
-        "👏 A plateia riu, vibrou e adotou a apresentação!",
-        "😌 Deu tudo quase certo, e isso já é lindo!",
-        "🎶 Afinação em beta, carisma em versão final!",
-        "🎤 A voz foi sincera, mesmo quando não foi exata!",
-        "😂 O ouvido questionou, mas o coração aprovou!",
-        "✨ Brilhou tanto que ninguém teve tempo de julgar!",
-        "🔥 O palco viu coisas, mas saiu agradecido!",
-        "👏 A entrega foi maior que trabalho de fim de período!",
-        "😎 Cantou como veterano em semana de integração!",
-        "🎶 A melodia pediu calma, mas você foi com emoção!",
-        "🎤 A voz foi no improviso, o sucesso foi planejado!",
-        "😂 A apresentação foi ousada e surpreendentemente querida!",
-        "🔥 Se faltou nota, sobrou personalidade!",
-        "👏 Não foi perfeito, foi melhor: foi inesquecível!",
-        "🎤 A resenha ficou séria agora!",
-        "🔥 Essa apresentação elevou o nível da turma!",
-        "✨ O karaokê universitário acaba de ganhar um ícone!",
-        "🎓 Cantou como se valesse nota na AV2!",
-        "📣 A turma foi à loucura!",
-        "🥇 Performance digna de medalha no RU!",
-        "😂 Isso aqui virou show de intervalo!",
-        "🎶 Afinou mais que trabalho em grupo bem feito!",
-        "🚀 Essa voz passou direto!",
-        "👏 Professor nenhum reprovaria essa apresentação!",
-        "🌟 Nasceu uma lenda do campus!",
-        "🎤 Microfone desbloqueado com sucesso!",
-        "🔥 O auditório imaginário aplaudiu de pé!",
-        "📚 Cantou mais que estudou pra prova!",
-        "🥳 Essa foi pra fechar a noite com chave de ouro!",
-        "💅 Entregou voz, presença e conceito!",
-        "🏆 Nota alta e moral elevada!",
-        "🎧 DJ do campus aprovou!",
-        "🤩 Essa entrou pro histórico da turma!",
-        "🍕 Performance boa o suficiente pra merecer pizza!",
-        "🎭 Presença de palco nível semana acadêmica!",
-        "🗣️ Soltou a voz sem medo do coeficiente!",
-        "⚡ Energia de quem dormiu oito horas!",
-        "🎤 Hoje o protagonismo veio forte!",
-        "✨ A faculdade não estava pronta pra isso!",
-        "👏 Palmas acadêmicas para essa lenda!",
-        "🔥 Isso aqui merecia certificado de horas complementares!",
-        "🎶 Cantou bonito e ainda saiu com moral!",
-        "🏛️ O campus inteiro sentiu essa energia!",
-        "🥂 Essa apresentação merece brinde no pós-aula!"
-      ];
+                const imagens = (data.files || [])
+                    .filter(arquivo => arquivo.mimeType && arquivo.mimeType.startsWith("image/"))
+                    .map(arquivo => `https://drive.google.com/thumbnail?id=${arquivo.id}&sz=w1000`);
 
-      lastMsgBox.textContent = "A comissão da torcida está calculando...";
+                if (imagens.length === 0) {
+                    renderizarSlider(fotosFallback);
+                    return;
+                }
 
-      let contador = 0;
+                renderizarSlider(imagens);
+            } catch (error) {
+                console.error(error);
+                renderizarSlider(fotosFallback);
+            }
+        }
 
-      const slot = setInterval(() => {
-        const randomScore = Math.floor(Math.random() * 101);
-        lastScoreBox.textContent = randomScore;
-        contador++;
-      }, 80);
+        function configurarBotaoEnvio() {
+            const link = document.getElementById("enviarFotoLink");
+            const qrImg = document.getElementById("qrFotoImg");
 
-      setTimeout(() => {
-        clearInterval(slot);
+            if (!link) return;
 
-        const msg = frases[Math.floor(Math.random() * frases.length)];
+            if (DRIVE_UPLOAD_LINK.includes("SEU_ID_DA_PASTA_DO_DRIVE_AQUI")) {
+                link.style.display = "none";
+                return;
+            }
 
-        lastScoreBox.textContent = notaFinal;
-        lastMsgBox.textContent = msg;
+            link.href = DRIVE_UPLOAD_LINK;
 
-        history.push({
-          title: currentTitle,
-          nota: notaFinal,
-          msg,
-          date: new Date().toISOString()
-        });
+            if (qrImg) {
+                const qrUrl = `https://api.qrserver.com/v1/create-qr-code/?size=240x240&margin=0&data=${encodeURIComponent(DRIVE_UPLOAD_LINK)}`;
+                qrImg.src = qrUrl;
+            }
+        }
 
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(history));
-        renderHistory();
-      }, 2000);
-    }
+        function iniciarFotos() {
+            configurarBotaoEnvio();
+            carregarFotosDrive();
 
-    function renderHistory(){
-      historyBox.innerHTML = "";
+            setInterval(carregarFotosDrive, ATUALIZAR_FOTOS_A_CADA);
+        }
 
-      if(history.length === 0){
-        historyBox.innerHTML = `
-          <div class="history-empty">
-            Ainda não temos apresentações no placar. Quando a primeira música terminar,
-            a torcida registra a nota aqui.
+        function finalizarApresentacao() {
+            if (!currentTitle) {
+                return;
+            }
+
+            const notaFinal = 70 + Math.floor(Math.random() * 31);
+
+            const frases = [
+                "😌 Afinação opcional, alegria obrigatória!",
+                "🎤 Tecnicamente duvidoso, emocionalmente impecável!",
+                "😂 A voz saiu no improviso, mas a festa ficou completa!",
+                "🔥 Não sabemos a nota vocal, mas a animação foi 10!",
+                "👏 Errou pouco, brilhou muito, e é isso que importa!",
+                "🎶 A música tentou fugir, mas o ritmo segurou!",
+                "😎 Cantou como quem nasceu pra dançar!",
+                "✨ A afinação oscilou, mas a energia foi de festa!",
+                "🎤 Foi no talento? Talvez. Na coragem? Com certeza!",
+                "😂 A música sofreu, mas o povo amou!",
+                "🔥 A voz deu umas voltas, mas chegou no refrão!",
+                "👏 Não foi playback, foi coragem ao vivo!",
+                "😌 A nota veio, a alegria não!",
+                "🎶 Afinou na intenção e venceu na animação!",
+                "🎤 A técnica vacilou, mas a plateia vibrou!",
+                "😂 Quem entendeu a letra, entendeu. Quem não entendeu, dançou!",
+                "✨ Presença de palco maior que o som da sanfona!",
+                "🔥 Cantou como quem não teme o balanço do baile!",
+                "👏 A melodia balançou, mas não caiu!",
+                "😎 Confiança de artista, preparo de quem chegou cedo na festa!",
+                "🎤 O microfone ficou confuso, mas respeitou!",
+                "😂 Foi uma experiência sonora e junina!",
+                "🎶 A música saiu diferente, mas saiu com personalidade!",
+                "🔥 Entregou tudo, inclusive algumas notas inesperadas!",
+                "👏 A turma não pediu bis, mas pensou com carinho!",
+                "😌 A afinação foi freestyle, o ritmo foi oficial!",
+                "🎤 O refrão veio forte, o resto veio na alegria!",
+                "😂 Cantou como quem descobriu a letra em tempo real!",
+                "✨ Foi caótico, foi fofo, foi memorável!",
+                "🔥 A energia compensou qualquer detalhe técnico!",
+                "👏 A voz passeou, mas a animação ficou!",
+                "🎶 O tom mudou, mas o espírito venceu!",
+                "😎 Entrou cantor casual, saiu patrimônio da folia!",
+                "🎤 A nota musical fugiu, mas a nota do povo veio!",
+                "😂 Performance digna de print no grupo da festa!",
+                "🔥 Cantou com a segurança de quem não saiu do ritmo!",
+                "👏 A plateia riu, vibrou e adotou a apresentação!",
+                "😌 Deu tudo quase certo, e isso já é lindo!",
+                "🎶 Afinação em beta, energia em versão final!",
+                "🎤 A voz foi sincera, mesmo quando não foi exata!",
+                "😂 O ouvido questionou, mas o coração aprovou!",
+                "✨ Brilhou tanto que ninguém teve tempo de julgar!",
+                "🔥 O palco viu coisas, mas saiu agradecido!",
+                "👏 A entrega foi maior que o som da fogueira!",
+                "😎 Cantou como veterano em noite de arraial!",
+                "🎶 A melodia pediu calma, mas você foi com emoção!",
+                "🎤 A voz foi no improviso, o sucesso foi planejado!",
+                "😂 A apresentação foi ousada e surpreendentemente querida!",
+                "🔥 Se faltou nota, sobrou personalidade!",
+                "👏 Não foi perfeito, foi melhor: foi inesquecível!",
+                "🎤 A folia ficou mais animada agora!",
+                "🔥 Essa apresentação elevou o nível da festa!",
+                "✨ O karaokê junino acaba de ganhar um ícone!",
+                "🎵 Cantou como se valesse torcida no forró!",
+                "📣 A turma foi à loucura!",
+                "🥇 Performance digna de medalha de melhor do arraial!",
+                "😂 Isso aqui virou hit da noite!",
+                "🎶 Afinou mais que música de Sanfona!",
+                "🚀 Essa voz passou direto no coração!",
+                "👏 O povo pediu bis e deu até palmas!",
+                "🌟 Nasceu uma lenda da festa!",
+                "🎤 Microfone desbloqueado com sucesso!",
+                "🔥 O arraial imaginário aplaudiu de pé!",
+                "💃 Dançou, cantou e conquistou a noite!",
+                "🥳 Essa foi pra fechar a noite com chave de ouro!",
+                "💅 Entregou voz, presença e conceito!",
+                "🏆 Nota alta e moral elevada!",
+                "🎧 O som do baile aprovou!",
+                "🤩 Essa entrou pro histórico da festa!",
+                "🍕 Performance boa o suficiente pra merecer um quentão!",
+                "🎭 Presença de palco nível noite de São João!",
+                "🗣️ Soltou a voz com alegria no peito!",
+                "⚡ Energia de quem chegou cedo na quadrilha!",
+                "🎤 Hoje o protagonismo veio forte!",
+                "✨ A fogueira não estava pronta pra isso!",
+                "👏 Palmas juninas para essa lenda!",
+                "🔥 Isso aqui merecia certificado de melhor do arraial!",
+                "🎶 Cantou bonito e ainda saiu com moral!",
+                "🏛️ O arraial inteiro sentiu essa energia!",
+                "🥂 Essa apresentação merece brinde de milho!"
+            ];
+
+            lastMsgBox.textContent = "A comissão da festa está calculando...";
+
+            let contador = 0;
+
+            const slot = setInterval(() => {
+                const randomScore = Math.floor(Math.random() * 101);
+                lastScoreBox.textContent = randomScore;
+                contador++;
+            }, 80);
+
+            setTimeout(() => {
+                clearInterval(slot);
+
+                const msg = frases[Math.floor(Math.random() * frases.length)];
+
+                lastScoreBox.textContent = notaFinal;
+                lastMsgBox.textContent = msg;
+
+                history.push({
+                    title: currentTitle,
+                    nota: notaFinal,
+                    msg,
+                    date: new Date().toISOString()
+                });
+
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(history));
+                renderHistory();
+
+                setTimeout(() => {
+                    if (fila.length > 0) {
+                        filaBanner.textContent = `👉 Tem gente na fila! Clique em "Chamar próximo" quando quiser.`;
+                    } else {
+                        sugerirMusica();
+                    }
+                }, 1200);
+            }, 2000);
+        }
+
+        function salvarFila() {
+            localStorage.setItem(FILA_STORAGE_KEY, JSON.stringify(fila));
+        }
+
+        function renderFila() {
+            filaCount.textContent = fila.length === 1 ? "1 na fila" : `${fila.length} na fila`;
+            filaList.innerHTML = "";
+
+            if (fila.length === 0) {
+                filaList.innerHTML = `
+          <div class="fila-empty">
+            Ninguém na fila ainda. Digite seu nome e a música que quer cantar pra entrar.
           </div>
         `;
-        return;
-      }
+                return;
+            }
 
-      history
-        .slice()
-        .reverse()
-        .forEach(item => {
-          const row = document.createElement("div");
-          row.className = "history-item";
+            fila.forEach((item, index) => {
+                const row = document.createElement("div");
+                row.className = "fila-item";
 
-          row.innerHTML = `
+                row.innerHTML = `
+          <div class="fila-pos">${index + 1}</div>
+          <div class="fila-info">
+            <div class="nome">${item.nome}</div>
+            <div class="musica">${item.musica}</div>
+          </div>
+          <button class="fila-remove" type="button" title="Remover da fila" data-index="${index}">✕</button>
+        `;
+
+                filaList.appendChild(row);
+            });
+
+            filaList.querySelectorAll(".fila-remove").forEach(btn => {
+                btn.addEventListener("click", () => {
+                    const idx = Number(btn.dataset.index);
+                    fila.splice(idx, 1);
+                    salvarFila();
+                    renderFila();
+                });
+            });
+        }
+
+        function entrarNaFila() {
+            const nome = filaNomeInput.value.trim();
+            const musica = filaMusicaInput.value.trim();
+
+            if (!nome || !musica) {
+                filaBanner.textContent = "Preencha seu nome e a música pra entrar na fila.";
+                return;
+            }
+
+            fila.push({ nome, musica });
+            salvarFila();
+            renderFila();
+
+            filaNomeInput.value = "";
+            filaMusicaInput.value = "";
+            filaBanner.textContent = `✅ ${nome} entrou na fila!`;
+        }
+
+        function chamarProximo() {
+            if (fila.length === 0) {
+                filaBanner.textContent = "A fila está vazia no momento.";
+                return;
+            }
+
+            const proximo = fila.shift();
+            salvarFila();
+            renderFila();
+
+            filaBanner.textContent = `🎤 Agora é a vez de ${proximo.nome}! Escolha o vídeo de "${proximo.musica}" que quiser cantar.`;
+
+            buscar(proximo.musica);
+        }
+
+        function renderHistory() {
+            historyBox.innerHTML = "";
+
+            if (history.length === 0) {
+                historyBox.innerHTML = `
+          <div class="history-empty">
+            Ainda não temos apresentações no placar. Quando a primeira música terminar,
+            a festa registra a nota aqui.
+          </div>
+        `;
+                return;
+            }
+
+            history
+                .slice()
+                .reverse()
+                .forEach(item => {
+                    const row = document.createElement("div");
+                    row.className = "history-item";
+
+                    row.innerHTML = `
             <div class="history-title" title="${item.title}">
               ${item.title}
             </div>
@@ -1023,20 +2121,36 @@
             </div>
           `;
 
-          historyBox.appendChild(row);
+                    historyBox.appendChild(row);
+                });
+        }
+
+        searchBtn.addEventListener("click", () => buscar());
+
+        sugerirBtn.addEventListener("click", sugerirMusica);
+
+        searchInput.addEventListener("keydown", event => {
+            if (event.key === "Enter") {
+                buscar();
+            }
         });
-    }
 
-    searchBtn.addEventListener("click", buscar);
+        filaEntrarBtn.addEventListener("click", entrarNaFila);
 
-    searchInput.addEventListener("keydown", event => {
-      if(event.key === "Enter"){
-        buscar();
-      }
-    });
+        filaChamarBtn.addEventListener("click", chamarProximo);
 
-    iniciarFotos();
-    renderHistory();
-  </script>
+        [filaNomeInput, filaMusicaInput].forEach(input => {
+            input.addEventListener("keydown", event => {
+                if (event.key === "Enter") {
+                    entrarNaFila();
+                }
+            });
+        });
+
+        iniciarFotos();
+        renderHistory();
+        renderFila();
+    </script>
 </body>
+
 </html>
