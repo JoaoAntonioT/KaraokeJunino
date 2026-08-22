@@ -4,20 +4,20 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Karaocota 🏳️‍🌈🎤</title>
+    <title>Karaocota — Festa do Gabriel Borba 🎤💙</title>
     <link rel="icon" type="image/png" href="./favicon.png">
 </head>
 <style>
     :root {
-        --green: #004AAD;
-        --green-dark: #002d72;
-        --yellow: #E4BA55;
-        --yellow-soft: #F5D98A;
-        --blue: #004AAD;
-        --red: #EC6953;
+        --green: #1868DB;
+        --green-dark: #0B3E8F;
+        --yellow: #6FB1FC;
+        --yellow-soft: #BFE0FF;
+        --blue: #1868DB;
+        --red: #3E7BFA;
         --white: #FEFEFE;
         --text: #FEFEFE;
-        --muted: #f3ead7;
+        --muted: #D8E6FF;
         --glass-border: rgba(254, 254, 254, 0.18);
         --shadow-soft: 0 18px 50px rgba(0, 0, 0, 0.28);
         --shadow-card: 0 14px 35px rgba(0, 0, 0, 0.22);
@@ -35,10 +35,10 @@
         font-family: "Segoe UI", Roboto, Arial, sans-serif;
         color: var(--text);
         background:
-            radial-gradient(circle at 20% 10%, rgba(228, 186, 85, 0.30), transparent 22%),
-            radial-gradient(circle at 80% 0%, rgba(236, 105, 83, 0.28), transparent 25%),
+            radial-gradient(circle at 20% 10%, rgba(111, 177, 252, 0.30), transparent 22%),
+            radial-gradient(circle at 80% 0%, rgba(62, 123, 250, 0.28), transparent 25%),
             radial-gradient(circle at 50% 100%, rgba(0, 74, 173, 0.42), transparent 30%),
-            linear-gradient(135deg, #3b1d0d 0%, #004AAD 42%, #2d120c 100%);
+            linear-gradient(135deg, #041534 0%, #0B3E8F 42%, #01142e 100%);
         display: flex;
         justify-content: center;
         padding: 28px;
@@ -79,7 +79,7 @@
         border-radius: var(--radius-lg);
         background:
             linear-gradient(135deg, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.055)),
-            linear-gradient(90deg, rgba(0, 156, 59, 0.25), rgba(255, 223, 0, 0.12), rgba(0, 39, 118, 0.28));
+            linear-gradient(90deg, rgba(24, 104, 219, 0.25), rgba(111, 177, 252, 0.15), rgba(0, 39, 118, 0.28));
         box-shadow: var(--shadow-soft);
         backdrop-filter: blur(18px);
         overflow: hidden;
@@ -175,16 +175,9 @@
         white-space: normal;
     }
 
-    #sugerirBtn {
-        background: linear-gradient(135deg, rgba(255, 255, 255, 0.20), rgba(255, 255, 255, 0.08));
-        color: var(--white);
-        border: 1px solid rgba(255, 255, 255, 0.25);
-        box-shadow: none;
-    }
-
     .search-panel {
         display: grid;
-        grid-template-columns: 1fr auto auto;
+        grid-template-columns: 1fr auto;
         gap: 10px;
         padding: 10px;
         border-radius: 18px;
@@ -300,7 +293,7 @@
 
     .arena-chip {
         color: #07210e;
-        background: linear-gradient(135deg, #d9ff6c, var(--yellow));
+        background: linear-gradient(135deg, #4da3ff, var(--yellow));
         padding: 7px 10px;
         border-radius: 999px;
         font-weight: 900;
@@ -559,7 +552,7 @@
     .fila-chamar-btn {
         width: 100%;
         margin-top: 12px;
-        background: linear-gradient(135deg, var(--green), #06c85a);
+        background: linear-gradient(135deg, var(--green), #2f8fff);
         color: var(--white);
     }
 
@@ -635,10 +628,10 @@
         justify-content: center;
         padding: 24px;
         background:
-            radial-gradient(circle at 20% 10%, rgba(255, 223, 0, 0.35), transparent 22%),
+            radial-gradient(circle at 20% 10%, rgba(111, 177, 252, 0.35), transparent 22%),
             radial-gradient(circle at 80% 0%, rgba(27, 77, 255, 0.35), transparent 25%),
-            radial-gradient(circle at 50% 100%, rgba(0, 156, 59, 0.45), transparent 28%),
-            linear-gradient(135deg, #031b14 0%, #061d46 48%, #020713 100%);
+            radial-gradient(circle at 50% 100%, rgba(11, 62, 143, 0.45), transparent 28%),
+            linear-gradient(135deg, #031030 0%, #061d46 48%, #020713 100%);
     }
 
     body.modo-mobile .app {
@@ -686,7 +679,7 @@
 
     .mobile-fila-card button {
         width: 100%;
-        background: linear-gradient(135deg, var(--green), #06c85a);
+        background: linear-gradient(135deg, var(--green), #2f8fff);
         color: var(--white);
     }
 
@@ -909,11 +902,11 @@
                     Ao vivo da festa
                 </div>
 
-                <h1>Karaocota 🎶</h1>
+                <h1>Festa do Gabriel Borba 🎤</h1>
 
                 <p class="subtitle">
-                    Escolha a música, solte a voz e entre no clima da festa junina. Aqui é fogueira,
-                    forró, alegria e muita animação entre os amigos.
+                    Escolha a música, solte a voz e entre no clima azul da noite. Aqui é festa,
+                    amizade e muita animação entre os amigos do Gabriel.
                 </p>
             </div>
 
@@ -926,14 +919,13 @@
                 <input id="q" type="search" placeholder="Pesquisar música para cantar..." autocomplete="off"
                     aria-label="Pesquisar música" />
                 <button id="searchBtn" type="button">Buscar 📣</button>
-                <button id="sugerirBtn" type="button" title="Sugerir uma música aleatória">🎲</button>
             </div>
         </header>
 
         <main class="left">
             <div class="section-title">
                 <strong>Palco da festa</strong>
-                <span>Junina e animada</span>
+                <span>Azul e animada</span>
             </div>
 
             <div class="player-shell">
@@ -946,7 +938,7 @@
                 <div class="now-playing" id="nowPlaying">
                     Nenhuma música selecionada ainda.
                 </div>
-                <div class="arena-chip">Modo quadrilha 🎶</div>
+                <div class="arena-chip">Modo festa 💙</div>
             </div>
 
             <div class="feedback" id="feedback">
@@ -977,7 +969,7 @@
 
             <section class="score-box">
                 <div class="score-label">
-                    <strong>Nota da Folia</strong>
+                    <strong>Nota da Festa</strong>
                     <em>Placar oficial</em>
                 </div>
 
@@ -993,7 +985,7 @@
 
             <section class="score-box">
                 <div class="score-label">
-                    <strong>Fila da Quadrilha</strong>
+                    <strong>Fila do Karaokê</strong>
                     <em id="filaCount">0 na fila</em>
                 </div>
 
@@ -1014,7 +1006,7 @@
 
             <section class="score-box">
                 <div class="score-label">
-                    <strong>Histórico da Folia</strong>
+                    <strong>Histórico da Festa</strong>
                     <em>Apresentações</em>
                 </div>
 
@@ -1027,15 +1019,15 @@
         </aside>
 
         <footer>
-            Criado por Jota — Hoje é fogueira, forró e música no coração 🎶✨
+            Criado por Jota — Hoje a noite é do Gabriel Borba: festa, amizade e música no coração 💙🎤
         </footer>
 
     </div>
 
     <div class="mobile-fila-overlay" id="mobileFilaOverlay">
         <div class="mobile-fila-card">
-            <div class="mobile-fila-emoji">�</div>
-            <h2>Karaocota</h2>
+            <div class="mobile-fila-emoji">🎤</div>
+            <h2>Festa do Gabriel Borba</h2>
             <p>Entre na fila e já já é a sua vez de cantar na festa!</p>
 
             <input id="filaMobNome" type="text" placeholder="Seu nome" autocomplete="off" />
@@ -1052,11 +1044,11 @@
         const YT_API_KEY = "AIzaSyAjeqfNjSBkSh_4d4y7igxxJdSVqOQPgiw";
 
         const MAX_RESULTS = 10;
-        const STORAGE_KEY = "karaoke_festa_junina";
+        const STORAGE_KEY = "karaoke_festa_gabriel";
 
         const DRIVE_API_KEY = "AIzaSyBcemYj70x7JFywmLPlPYL-Enk7eUqjVHo";
-        const DRIVE_FOLDER_ID = "1kH2PhB63I118yb0PtAtcYGk15YmeuCRj";
-        const DRIVE_UPLOAD_LINK = "https://drive.google.com/drive/folders/1kH2PhB63I118yb0PtAtcYGk15YmeuCRj";
+        const DRIVE_FOLDER_ID = "1IBc9pq3ITyn4-JggxawDI0hWzGHDX_DG";
+        const DRIVE_UPLOAD_LINK = "https://drive.google.com/drive/folders/1IBc9pq3ITyn4-JggxawDI0hWzGHDX_DG?usp=sharing";
 
         const fotosFallback = [
             "https://imgur.com/nNYjkUt.png",
@@ -1065,531 +1057,6 @@
         const TEMPO_FOTO = 6000;
         const ATUALIZAR_FOTOS_A_CADA = 30000;
 
-
-        const SUGESTOES_KARAOKE = [
-            "Evidências Chitãozinho e Xororó",
-            "Deus e Eu no Sertão Ana Castela",
-            "Show das Poderosas Anitta",
-            "Segue o Seco Melly",
-            "Não Existe Amor em SP Mc Kevin",
-            "Ai Se Eu Te Pego Michel Teló",
-            "Erro Gustavo Mioto",
-            "Vidinha de Balada Zé Neto e Cristiano",
-            "Modo Turbo Simone Mendes",
-            "Envolver Anitta",
-            "Malandramente Vitin Coragem",
-            "Cheia de Manias Raça Negra",
-            "Danado de Bom Ávine Vinny",
-            "Reginalda Fabiana Cambota",
-            "Batidão Romântico",
-            "Garota de Ipanema",
-            "É o Amor Zezé Di Camargo e Luciano",
-            "Bolo de Roupa Zé Vaqueiro",
-            "Dias Melhores Jota Quest",
-            "Como é Grande o Meu Amor por Você Roberto Carlos",
-            "Deus e Eu no Sertão Ana Castela",
-            "Evidências Chitãozinho e Xororó",
-            "Boate Azul Bruno e Marrone",
-            "Nosso Quadro Ana Castela",
-            "Leão Marília Mendonça",
-            "Erro Gostoso Simone Mendes",
-            "50 Reais Naiara Azevedo",
-            "Festa no Apê Latino",
-            "Meteoro Luan Santana",
-            "Camaro Amarelo Munhoz e Mariano",
-            "Batom de Cereja Israel e Rodolffo",
-            "Liberdade Provisória Henrique e Juliano",
-            "Pipoco Ana Castela",
-            "Roça em Mim Ana Castela",
-            "Esqueça-me Se For Capaz Marília Mendonça",
-            "Infiel Marília Mendonça",
-            "Eu Sei De Cor Marília Mendonça",
-            "Todo Mundo Vai Sofrer Marília Mendonça",
-            "Medo Bobo Maiara e Maraisa",
-            "Aí Eu Bebo Maiara e Maraisa",
-            "Ouvi Dizer Melim",
-            "Bohemian Rhapsody Queen",
-            "Domingo no Parque Gilberto Gil",
-            "Diamonds Rihanna",
-            "Ocean Eyes Billie Eilish",
-            "Vai Malandra Anitta",
-            "Águas de Março Elis Regina e Tom Jobim",
-            "Gasolina Daddy Yankee",
-            "I Want It That Way Backstreet Boys",
-            "Linda Roupa Nova",
-            "Eu Era Um Lobisomem Juvenil Legião Urbana",
-            "Felicidade Seu Jorge",
-            "Melhor Eu Ir Grupo Menos é Mais",
-            "I Wanna Dance With Somebody Whitney Houston",
-            "Scar Tissue Red Hot Chili Peppers",
-            "Whisky a Go Go Roupa Nova",
-            "Don't Stop Til You Get Enough Michael Jackson",
-            "Flor e o Beija-Flor Henrique e Juliano",
-            "Billie Jean Michael Jackson",
-            "New York New York Frank Sinatra",
-            "Balada Gustavo Lima",
-            "Detalhes Roberto Carlos",
-            "Dois Corações Melim",
-            "Amor de Que Simone Mendes",
-            "Gatinha Assanhada Gusttavo Lima",
-            "A Whole New World Aladdin",
-            "Englishman In New York Sting",
-            "Lapada Dela Grupo Menos é Mais",
-            "Fricote Luiz Caldas",
-            "Smells Like Teen Spirit Nirvana",
-            "Mina do Condomínio Seu Jorge",
-            "Volta Pra Mim Roupa Nova",
-            "Houdini Dua Lipa",
-            "Always Remember Us This Way Lady Gaga",
-            "Anna Julia Los Hermanos",
-            "Cobaia Lauana Prado",
-            "Can You Feel The Love Tonight Elton John",
-            "Zé do Caroço Leci Brandão",
-            "Peaches Justin Bieber",
-            "Natasha Capital Inicial",
-            "Photograph Ed Sheeran",
-            "Sozinho Caetano Veloso",
-            "Someone Like You Adele",
-            "Coração Bobo Alceu Valença",
-            "What Was I Made For Billie Eilish",
-            "Livin La Vida Loca Ricky Martin",
-            "Johnny B Goode Chuck Berry",
-            "Chalana Almir Sater",
-            "A Maior Saudade Henrique e Juliano",
-            "Seguindo No Trem Azul Roupa Nova",
-            "Modo Turbo Luisa Sonza Anitta Pabllo Vittar",
-            "Que Bloco É Esse Ilê Aiyê",
-            "Carta Aos Missionários Uns e Outros",
-            "Garçom Reginaldo Rossi",
-            "Wave Tom Jobim",
-            "Die For You The Weeknd",
-            "Bloqueado Gustavo Lima",
-            "É Tarde Demais Raça Negra",
-            "Crazy In Love Beyonce",
-            "Stairway To Heaven Led Zeppelin",
-            "Party In The USA Miley Cyrus",
-            "Gimme More Britney Spears",
-            "A Fórmula do Amor Kid Abelha",
-            "We Found Love Rihanna",
-            "Work Rihanna",
-            "Grenade Bruno Mars",
-            "Sorte Grande Ivete Sangalo",
-            "Let It Be The Beatles",
-            "Sonhei Com Você Milionário e José Rico",
-            "The Real Slim Shady Eminem",
-            "Don't Go Breaking My Heart Elton John",
-            "Bamboleo Gipsy Kings",
-            "Acima do Sol Skank",
-            "Beauty and the Beast Celine Dion",
-            "W Brasil Jorge Ben Jor",
-            "Amiga da Minha Mulher Seu Jorge",
-            "Cruel Summer Taylor Swift",
-            "It's Gonna Be Me NSYNC",
-            "Coração Espinhado Grupo Menos é Mais",
-            "Everybody Backstreet Boys",
-            "Danço e Balanço É o Tchan",
-            "Baby One More Time Britney Spears",
-            "Stay Justin Bieber e The Kid LAROI",
-            "Stay Rihanna",
-            "When I Was Your Man Bruno Mars",
-            "Smooth Criminal Michael Jackson",
-            "I Want To Break Free Queen",
-            "Será Legião Urbana",
-            "Que Pena Que Acabou Gusttavo Lima",
-            "Hips Don't Lie Shakira",
-            "Lanterna dos Afogados Paralamas do Sucesso",
-            "Something The Beatles",
-            "Asa Branca Luiz Gonzaga",
-            "Vento no Litoral Legião Urbana",
-            "We Are The Champions Queen",
-            "Que Maravilha Jorge Ben Jor",
-            "Champagne Supernova Oasis",
-            "We Are Carnaval Ivete Sangalo",
-            "Evidências Originais Chitãozinho e Xororó",
-            "All Star Nando Reis",
-            "Kuduro Latino",
-            "Maravilha de Sentimento Raça Negra",
-            "Love Of My Life Queen",
-            "Come Together The Beatles",
-            "Chuck Berry You Never Can Tell Gil",
-            "Pagode Russo Luiz Gonzaga",
-            "Hey Jude The Beatles",
-            "Roxanne The Police",
-            "Rain On Me Lady Gaga",
-            "I Can't Help Falling in Love Elvis Presley",
-            "Meu Jeito de Amar Ferrugem",
-            "Vontade de Morder Você Simone e Simaria",
-            "Climatizar Ferrugem",
-            "Blue Suede Shoes Elvis Presley",
-            "The Winner Takes It All ABBA",
-            "We Will Rock You Queen",
-            "Corcovado Tom Jobim",
-            "Palco Gilberto Gil",
-            "Péssimo Negócio Dilsinho",
-            "Velocidade da Luz Grupo Revelação",
-            "Primeiros Erros Kiko Zambianchi",
-            "Californication Red Hot Chili Peppers",
-            "Que País É Este Legião Urbana",
-            "Coração Cigano Luan Santana",
-            "Quando o Telefone Toca Raça Negra",
-            "La Camisa Negra Juanes",
-            "Cem Mil Luan Santana",
-            "Castle On The Hill Ed Sheeran",
-            "Greatest Love Of All Whitney Houston",
-            "Olhos Vermelhos Capital Inicial",
-            "Beijinho no Ombro Valesca Popozuda",
-            "Hero Enrique Iglesias",
-            "Só Hoje Jota Quest",
-            "Dormi na Praça Bruno e Marrone",
-            "Anunciação Alceu Valença",
-            "Deixa Acontecer Grupo Revelação",
-            "Bandolins Osvaldo Montenegro",
-            "Fui Fiel Gusttavo Lima",
-            "Amigo Roberto Carlos",
-            "Alegria Alegria Caetano Veloso",
-            "Shake It Off Taylor Swift",
-            "Isn't She Lovely Stevie Wonder",
-            "Easy On Me Adele",
-            "País Tropical Jorge Ben Jor",
-            "Bad Michael Jackson",
-            "Chove Chuva Jorge Ben Jor",
-            "Pintura Íntima Kid Abelha",
-            "O Leãozinho Caetano Veloso",
-            "Wannabe Spice Girls",
-            "Metade Osvaldo Montenegro",
-            "Starboy The Weeknd",
-            "Anti-Hero Taylor Swift",
-            "Dias Melhores Jota Quest",
-            "Dancing Queen ABBA",
-            "Billie Eilish Bad Guy Billie Eilish",
-            "Womanizer Britney Spears",
-            "Jailhouse Rock Elvis Presley",
-            "Diariamente Nando Reis",
-            "Try Everything Shakira",
-            "Você É Linda Caetano Veloso",
-            "Man In The Mirror Michael Jackson",
-            "Ai Se Eu Te Pego Michel Teló",
-            "Estrada da Vida Milionário e José Rico",
-            "Andar Com Fé Gilberto Gil",
-            "Ti Ti Ti Arlindo Cruz",
-            "Just The Way You Are Bruno Mars",
-            "Blinding Lights The Weeknd",
-            "Luz dos Olhos Nando Reis",
-            "Roll Over Beethoven Chuck Berry",
-            "Part Of Your World Pequena Sereia",
-            "22 Taylor Swift",
-            "Rock With You Michael Jackson",
-            "Tiny Dancer Elton John",
-            "Don't Stop Me Now Queen",
-            "Ciumeira Marília Mendonça",
-            "Under The Bridge Red Hot Chili Peppers",
-            "Parado No Bailão MC L da 20",
-            "Geração Coca-Cola Legião Urbana",
-            "Brincar de Ser Feliz Chitãozinho e Xororó",
-            "Black Or White Michael Jackson",
-            "Meu Abrigo Melim",
-            "Careless Whisper George Michael",
-            "La Tortura Shakira",
-            "La Isla Bonita Madonna",
-            "Bola Rebola Anitta e Tropkillaz",
-            "Best Of You Foo Fighters",
-            "Burguesinha Seu Jorge",
-            "Last Christmas Wham",
-            "Waterloo ABBA",
-            "Do Seu Lado Jota Quest",
-            "Sign Of The Times Harry Styles",
-            "Ilha Luan Santana",
-            "Lepo Lepo Psirico",
-            "Whenever Wherever Shakira",
-            "Doce Paixão Raça Negra",
-            "Save Your Tears The Weeknd",
-            "Alagados Paralamas do Sucesso",
-            "Meu Erro Paralamas do Sucesso",
-            "Thriller Michael Jackson",
-            "Style Taylor Swift",
-            "Come As You Are Nirvana",
-            "Everlong Foo Fighters",
-            "Malandragem Cássia Eller",
-            "Killer Queen Queen",
-            "Halo Beyonce",
-            "Cheia de Manias Raça Negra",
-            "Vem Meu Amor Banda Eva",
-            "Meu Erro Paralamas",
-            "Levada Louca Banda Eva",
-            "Escreve Aí Luan Santana",
-            "Bijuteria Bruno e Marrone",
-            "24K Magic Bruno Mars",
-            "Feliz Navidad Jose Feliciano",
-            "How Far I'll Go Moana",
-            "My Way Frank Sinatra",
-            "Telefone Mudo Trio Parada Dura",
-            "Bad Romance Lady Gaga",
-            "The Power Of Love Celine Dion",
-            "Here Comes The Sun The Beatles",
-            "Lover Taylor Swift",
-            "Giz Legião Urbana",
-            "New Rules Dua Lipa",
-            "Bailando Enrique Iglesias",
-            "Festa Ivete Sangalo",
-            "Superstition Stevie Wonder",
-            "Beat It Michael Jackson",
-            "Karma Police Radiohead",
-            "De Quem É A Culpa Marília Mendonça",
-            "Macarena Los Del Rio",
-            "Tic Tic Tac Carrapicho",
-            "Antologia Shakira",
-            "Mas Que Nada Jorge Ben Jor",
-            "Levitating Dua Lipa",
-            "Velha Infância Tribalistas",
-            "Olha a Explosão MC Kevinho",
-            "Wake Me Up Before You Go Go Wham",
-            "O Bêbado e a Equilibrista Elis Regina",
-            "Vogue Madonna",
-            "Rocket Man Elton John",
-            "Endless Love Diana Ross e Lionel Richie",
-            "Let It Go Idina Menzel",
-            "Dance The Night Dua Lipa",
-            "Desperado Eagles",
-            "Wonderwall Oasis",
-            "Blank Space Taylor Swift",
-            "Primeiros Erros Capital Inicial",
-            "Twist and Shout The Beatles",
-            "Break My Soul Beyonce",
-            "Que Se Chama Amor Raça Negra",
-            "Inventor dos Amores Gusttavo Lima",
-            "Circle Of Life Elton John",
-            "Lithium Nirvana",
-            "Refém Dilsinho",
-            "Gelo Melim",
-            "Without Me Eminem",
-            "Deus Me Livre Raça Negra",
-            "Everytime Britney Spears",
-            "Otherside Red Hot Chili Peppers",
-            "Zé da Recaída Gusttavo Lima",
-            "Hung Up Madonna",
-            "Me Namora Bezerra da Silva",
-            "Graveto Marília Mendonça",
-            "O Céu Explica Tudo Dilsinho",
-            "À Sua Maneira Capital Inicial",
-            "Fields Of Gold Sting",
-            "Shape of You Ed Sheeran",
-            "Morena Luan Santana",
-            "Chiquitita ABBA",
-            "Garota Nacional Skank",
-            "10 Por Cento Maiara e Maraisa",
-            "Arerê Banda Eva",
-            "Fácil Jota Quest",
-            "Love Me Tender Elvis Presley",
-            "I Just Called To Say I Love You Stevie Wonder",
-            "Don't Look Back In Anger Oasis",
-            "Como Eu Quero Kid Abelha",
-            "Olha Pro Céu Luiz Gonzaga",
-            "Skyfall Adele",
-            "Carolina Seu Jorge",
-            "Hello Adele",
-            "Talking To The Moon Bruno Mars",
-            "Sorte Que Cê Beija Bem Maiara e Maraisa",
-            "La Bamba Ritchie Valens",
-            "Ralando o Tchan Tchan",
-            "I Want To Hold Your Hand The Beatles",
-            "Say You'll Be There Spice Girls",
-            "Killing Me Softly Fugees",
-            "All Night Long Lionel Richie",
-            "Sorry Justin Bieber",
-            "Every Breath You Take The Police",
-            "Girassol Alceu Valença",
-            "Homem de Família Gustavo Lima",
-            "Just Dance Lady Gaga",
-            "Rebolation Parangolé",
-            "Human Nature Michael Jackson",
-            "Whole Lotta Love Led Zeppelin",
-            "Amor Maior Jota Quest",
-            "Vem Andar Comigo Jota Quest",
-            "Loka Anitta e Simone e Simaria",
-            "Say You Say Me Lionel Richie",
-            "Stand By Me Ben E King",
-            "Vou Botar Teu Nome na Macumba Tchan",
-            "Morena Tropicana Alceu Valença",
-            "Sinônimos Chitãozinho e Xororó",
-            "Arranhão Henrique e Juliano",
-            "Mamma Mia ABBA",
-            "I Will Always Love You Whitney Houston",
-            "Melhor Eu Ir Péricles",
-            "Don't Start Now Dua Lipa",
-            "Message In A Bottle The Police",
-            "Casa no Campo Elis Regina",
-            "Flowers Miley Cyrus",
-            "Yesterday The Beatles",
-            "Wrecking Ball Miley Cyrus",
-            "Hoje Eu Tô Solteira Maraisa",
-            "It's My Life Bon Jovi",
-            "My Girl The Temptations",
-            "Garota Nota 100 Latino",
-            "Under The Sea Pequena Sereia",
-            "Shape Of My Heart Sting",
-            "Sinto Sua Falta Ferrugem",
-            "Radio Ga Ga Queen",
-            "Lista Osvaldo Montenegro",
-            "Rolling in the Deep Adele",
-            "Oops I Did It Again Britney Spears",
-            "Baby Justin Bieber",
-            "Despacito Luis Fonsi",
-            "Show das Poderosas Anitta",
-            "Quando o Mel é Bom Simone e Simaria",
-            "Faroeste Caboclo Legião Urbana",
-            "Esperando Na Janela Gilberto Gil",
-            "Dona Roupa Nova",
-            "My Heart Will Go On Celine Dion",
-            "Chorando Se Foi Kaoma",
-            "Supera Marília Mendonça",
-            "Dois Rios Skank",
-            "Imagine John Lennon",
-            "Perfect Ed Sheeran",
-            "My Way Limp Bizkit",
-            "Tempo Perdido Legião Urbana",
-            "Like a Prayer Madonna",
-            "Take It Easy Eagles",
-            "Fly Me To The Moon Frank Sinatra",
-            "Hakuna Matata Elton John",
-            "Sweet Child O Mine Guns N Roses",
-            "Poeira Ivete Sangalo",
-            "La Vie En Rose Edith Piaf",
-            "Locked Out Of Heaven Bruno Mars",
-            "Vagalumes Pollo",
-            "Happier Than Ever Billie Eilish",
-            "Love Yourself Justin Bieber",
-            "Pais e Filhos Legião Urbana",
-            "Umbrella Rihanna",
-            "Envolver Anitta",
-            "Como Nossos Pais Elis Regina",
-            "Desafinado João Gilberto",
-            "Eva Banda Eva",
-            "Chega de Saudade João Gilberto",
-            "You Belong With Me Taylor Swift",
-            "Under Pressure Queen e David Bowie",
-            "Hello Lionel Richie",
-            "Faith George Michael",
-            "Xote das Meninas Luiz Gonzaga",
-            "Maria Ricky Martin",
-            "No Scrubs TLC",
-            "Como É Grande O Meu Amor Por Você Roberto Carlos",
-            "Lambada Kaoma",
-            "Physical Dua Lipa",
-            "Fio de Cabelo Chitãozinho e Xororó",
-            "Daqui Pra Sempre Manu Bahtidão e Simone Mendes",
-            "Material Girl Madonna",
-            "Taj Mahal Jorge Ben Jor",
-            "Waka Waka Shakira",
-            "Garota de Ipanema Tom Jobim",
-            "Single Ladies Beyonce",
-            "Love Story Taylor Swift",
-            "Emoções Roberto Carlos",
-            "Poker Face Lady Gaga",
-            "Coração Partido Grupo Menos é Mais",
-            "Na Moral Jota Quest",
-            "Cigana Raça Negra",
-            "Livin On A Prayer Bon Jovi",
-            "Hotel California Eagles",
-            "Bye Bye Bye NSYNC",
-            "Tocando em Frente Almir Sater",
-            "Meiga e Abusada Anitta",
-            "Uptown Funk Bruno Mars",
-            "Tempo Rei Gilberto Gil",
-            "Fascinação Elis Regina",
-            "Vingança Luan Santana",
-            "O Sol Jota Quest",
-            "Volare Gipsy Kings",
-            "We Don't Talk About Bruno Encanto",
-            "Passe Em Casa Tribalistas",
-            "I'm Still Standing Elton John",
-            "Penhasco Luisa Sonza",
-            "Segura o Tchan Tchan",
-            "Suspicious Minds Elvis Presley",
-            "Aquele Abraço Gilberto Gil",
-            "Because You Loved Me Celine Dion",
-            "What a Wonderful World Louis Armstrong",
-            "Beleza Rara Banda Eva",
-            "Your Song Elton John",
-            "Apelido Carinhoso Gustavo Lima",
-            "Monte Castelo Legião Urbana",
-            "As It Was Harry Styles",
-            "Somebody To Love Queen",
-            "Cachorrinhas Luisa Sonza",
-            "Quase Sem Querer Legião Urbana",
-            "All By Myself Celine Dion",
-            "Like a Virgin Madonna",
-            "Lovely Billie Eilish",
-            "Toxic Britney Spears",
-            "Baile de Favela MC João",
-            "Thinking Out Loud Ed Sheeran",
-            "Cuida Bem Dela Henrique e Juliano",
-            "Can't Feel My Face The Weeknd",
-            "Set Fire To The Rain Adele",
-            "Bota Na Cabeça Dilsinho",
-            "Chico Luisa Sonza",
-            "Termina Comigo Antes Gustavo Lima",
-            "Choram as Rosas Bruno e Marrone",
-            "Vida Vazia Bruno e Marrone",
-            "Aonde Quer Que Eu Vá Paralamas",
-            "Watermelon Sugar Harry Styles",
-            "Na Hora da Raiva Henrique e Juliano",
-            "Shallow Lady Gaga",
-            "Remember Me Coco",
-            "Lose Yourself Eminem",
-            "Cheiro da Carolina Luiz Gonzaga",
-            "Waterfalls TLC",
-            "Pirata e Tesouro Ferrugem",
-            "Balada Boa Gusttavo Lima",
-            "Por Enquanto Cássia Eller",
-            "Eduardo e Mônica Legião Urbana",
-            "Creep Radiohead",
-            "Vidinha de Balada Henrique e Juliano",
-            "La Belle de Jour Alceu Valença",
-            "Cardigan Taylor Swift",
-            "Viva La Vida Coldplay",
-            "Yellow Coldplay",
-            "Fix You Coldplay",
-            "Paradise Coldplay",
-            "Adventure Of A Lifetime Coldplay",
-            "Clocks Coldplay",
-            "Someone Like You Van Morrison",
-            "Brown Eyed Girl Van Morrison",
-            "Sweet Caroline Neil Diamond",
-            "I'm Yours Jason Mraz",
-            "Lucky Jason Mraz",
-            "Riptide Vance Joy",
-            "Ho Hey The Lumineers",
-            "Counting Stars OneRepublic",
-            "Apologize OneRepublic",
-            "Secrets OneRepublic",
-            "Boulevard Of Broken Dreams Green Day",
-            "American Idiot Green Day",
-            "Basket Case Green Day",
-            "Wake Me Up When September Ends Green Day",
-            "Mr Brightside The Killers",
-            "Somebody Told Me The Killers",
-            "Human The Killers",
-            "Use Somebody Kings Of Leon",
-            "Sex On Fire Kings Of Leon",
-            "Radioactive Imagine Dragons",
-            "Believer Imagine Dragons",
-            "Demons Imagine Dragons",
-            "Thunder Imagine Dragons",
-            "Natural Imagine Dragons",
-            "High Hopes Panic At The Disco",
-            "House Of The Rising Sun The Animals",
-            "Lean On Me Bill Withers",
-            "Ain't No Sunshine Bill Withers",
-            "I Want You Back Jackson 5",
-            "ABC Jackson 5",
-            "Gimme Gimme Gimme ABBA",
-            "Take On Me A-ha",
-            "Sweet Dreams Eurythmics",
-            "Everybody Talks Neon Trees",
-            "Shut Up and Dance Walk The Moon",
-        ];
-
-        let ultimaSugestao = "";
 
         // ===== FILA DE CANTO =====
         const FILA_STORAGE_KEY = STORAGE_KEY + "_fila";
@@ -1600,7 +1067,6 @@
 
         const searchInput = document.getElementById("q");
         const searchBtn = document.getElementById("searchBtn");
-        const sugerirBtn = document.getElementById("sugerirBtn");
         const resultsBox = document.getElementById("results");
         const feedbackBox = document.getElementById("feedback");
         const nowPlayingBox = document.getElementById("nowPlaying");
@@ -1708,20 +1174,6 @@
             }
         }
 
-        function sugerirMusica() {
-            let candidatas = SUGESTOES_KARAOKE.filter(s => s !== ultimaSugestao);
-
-            if (candidatas.length === 0) {
-                candidatas = SUGESTOES_KARAOKE;
-            }
-
-            const escolhida = candidatas[Math.floor(Math.random() * candidatas.length)];
-            ultimaSugestao = escolhida;
-
-            buscar(escolhida);
-            setFeedback(`🎲 Sugestão da casa: "${escolhida}". Bora cantar essa?`);
-        }
-
         function renderResults(items) {
             resultsBox.innerHTML = "";
 
@@ -1750,7 +1202,7 @@
                     lastScoreBox.textContent = "—";
                     lastMsgBox.textContent = "Valendo nota, alegria e o melhor da festa.";
                     nowPlayingBox.textContent = `Tocando agora: ${title}`;
-                    setFeedback("Música carregada. Quando terminar, a Nota da Folia aparece automaticamente.");
+                    setFeedback("Música carregada. Quando terminar, a Nota da Festa aparece automaticamente.");
                 };
 
                 card.addEventListener("click", playVideo);
@@ -1909,12 +1361,12 @@
                 "🎶 Afinou na intenção e venceu na animação!",
                 "🎤 A técnica vacilou, mas a plateia vibrou!",
                 "😂 Quem entendeu a letra, entendeu. Quem não entendeu, dançou!",
-                "✨ Presença de palco maior que o som da sanfona!",
+                "✨ Presença de palco maior que o som das caixas de som!",
                 "🔥 Cantou como quem não teme o balanço do baile!",
                 "👏 A melodia balançou, mas não caiu!",
                 "😎 Confiança de artista, preparo de quem chegou cedo na festa!",
                 "🎤 O microfone ficou confuso, mas respeitou!",
-                "😂 Foi uma experiência sonora e junina!",
+                "😂 Foi uma experiência sonora e animada!",
                 "🎶 A música saiu diferente, mas saiu com personalidade!",
                 "🔥 Entregou tudo, inclusive algumas notas inesperadas!",
                 "👏 A turma não pediu bis, mas pensou com carinho!",
@@ -1936,8 +1388,8 @@
                 "😂 O ouvido questionou, mas o coração aprovou!",
                 "✨ Brilhou tanto que ninguém teve tempo de julgar!",
                 "🔥 O palco viu coisas, mas saiu agradecido!",
-                "👏 A entrega foi maior que o som da fogueira!",
-                "😎 Cantou como veterano em noite de arraial!",
+                "👏 A entrega foi maior que o som das caixas de som!",
+                "😎 Cantou como veterano em noite de festa!",
                 "🎶 A melodia pediu calma, mas você foi com emoção!",
                 "🎤 A voz foi no improviso, o sucesso foi planejado!",
                 "😂 A apresentação foi ousada e surpreendentemente querida!",
@@ -1946,33 +1398,33 @@
                 "🎤 A folia ficou mais animada agora!",
                 "🔥 Essa apresentação elevou o nível da festa!",
                 "✨ O karaokê junino acaba de ganhar um ícone!",
-                "🎵 Cantou como se valesse torcida no forró!",
+                "🎵 Cantou como se valesse torcida da pista!",
                 "📣 A turma foi à loucura!",
-                "🥇 Performance digna de medalha de melhor do arraial!",
+                "🥇 Performance digna de medalha de melhor da festa!",
                 "😂 Isso aqui virou hit da noite!",
-                "🎶 Afinou mais que música de Sanfona!",
+                "🎶 Afinou mais que a última música da festa!",
                 "🚀 Essa voz passou direto no coração!",
                 "👏 O povo pediu bis e deu até palmas!",
                 "🌟 Nasceu uma lenda da festa!",
                 "🎤 Microfone desbloqueado com sucesso!",
-                "🔥 O arraial imaginário aplaudiu de pé!",
+                "🔥 A festa imaginária aplaudiu de pé!",
                 "💃 Dançou, cantou e conquistou a noite!",
                 "🥳 Essa foi pra fechar a noite com chave de ouro!",
                 "💅 Entregou voz, presença e conceito!",
                 "🏆 Nota alta e moral elevada!",
                 "🎧 O som do baile aprovou!",
                 "🤩 Essa entrou pro histórico da festa!",
-                "🍕 Performance boa o suficiente pra merecer um quentão!",
-                "🎭 Presença de palco nível noite de São João!",
+                "🍕 Performance boa o suficiente pra merecer um brinde!",
+                "🎭 Presença de palco nível grande noite de festa!",
                 "🗣️ Soltou a voz com alegria no peito!",
-                "⚡ Energia de quem chegou cedo na quadrilha!",
+                "⚡ Energia de quem chegou cedo pra festa!",
                 "🎤 Hoje o protagonismo veio forte!",
-                "✨ A fogueira não estava pronta pra isso!",
-                "👏 Palmas juninas para essa lenda!",
-                "🔥 Isso aqui merecia certificado de melhor do arraial!",
+                "✨ A pista não estava pronta pra isso!",
+                "👏 Palmas de pé para essa lenda!",
+                "🔥 Isso aqui merecia certificado de melhor da festa!",
                 "🎶 Cantou bonito e ainda saiu com moral!",
-                "🏛️ O arraial inteiro sentiu essa energia!",
-                "🥂 Essa apresentação merece brinde de milho!"
+                "🏛️ A festa inteira sentiu essa energia!",
+                "🥂 Essa apresentação merece um brinde!"
             ];
 
             lastMsgBox.textContent = "A comissão da festa está calculando...";
@@ -2007,7 +1459,7 @@
                     if (fila.length > 0) {
                         filaBanner.textContent = `👉 Tem gente na fila! Clique em "Chamar próximo" quando quiser.`;
                     } else {
-                        sugerirMusica();
+                        setFeedback("Pesquise a próxima música para continuar a festa.");
                     }
                 }, 1200);
             }, 2000);
@@ -2126,8 +1578,6 @@
         }
 
         searchBtn.addEventListener("click", () => buscar());
-
-        sugerirBtn.addEventListener("click", sugerirMusica);
 
         searchInput.addEventListener("keydown", event => {
             if (event.key === "Enter") {
